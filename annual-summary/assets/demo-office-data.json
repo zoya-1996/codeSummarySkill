@@ -1,0 +1,2714 @@
+{
+ "version": "1.0.0",
+ "meta": {
+  "label": "2026",
+  "labelBig": "2026",
+  "labelSmall": "",
+  "nextLabel": "2027",
+  "since": "2026-01-01",
+  "until": "2026-12-31",
+  "today": "2026-12-09",
+  "end": "2026-12-09",
+  "daysTotal": 365,
+  "daysElapsed": 343,
+  "partial": true,
+  "persona": "office",
+  "verb": "保存",
+  "generatedAt": "2026-12-09T21:36:55+08:00",
+  "privateFiles": 0
+ },
+ "me": {
+  "name": "林夕"
+ },
+ "totals": {
+  "events": 144,
+  "commits": 0,
+  "saves": 144,
+  "activeDays": 103,
+  "projects": 9,
+  "projectsAll": 10,
+  "newProjects": 9,
+  "linesAdded": 0,
+  "linesDeleted": 0,
+  "filesChanged": 120,
+  "nightEvents": 18,
+  "deepNightEvents": 3,
+  "weekendEvents": 18,
+  "weekendDays": 10,
+  "fixCommits": 0,
+  "featCommits": 0,
+  "tags": 0,
+  "aiCoauthored": 0,
+  "aiAuthored": 0
+ },
+ "prev": null,
+ "daily": {
+  "2026-01-02": [
+   0,
+   1
+  ],
+  "2026-01-09": [
+   0,
+   2
+  ],
+  "2026-01-16": [
+   0,
+   1
+  ],
+  "2026-01-19": [
+   0,
+   1
+  ],
+  "2026-01-23": [
+   0,
+   1
+  ],
+  "2026-01-27": [
+   0,
+   1
+  ],
+  "2026-01-29": [
+   0,
+   1
+  ],
+  "2026-01-30": [
+   0,
+   1
+  ],
+  "2026-02-06": [
+   0,
+   1
+  ],
+  "2026-02-09": [
+   0,
+   1
+  ],
+  "2026-02-16": [
+   0,
+   1
+  ],
+  "2026-02-24": [
+   0,
+   3
+  ],
+  "2026-02-25": [
+   0,
+   1
+  ],
+  "2026-02-27": [
+   0,
+   1
+  ],
+  "2026-03-02": [
+   0,
+   1
+  ],
+  "2026-03-06": [
+   0,
+   2
+  ],
+  "2026-03-09": [
+   0,
+   6
+  ],
+  "2026-03-10": [
+   0,
+   1
+  ],
+  "2026-03-11": [
+   0,
+   2
+  ],
+  "2026-03-12": [
+   0,
+   1
+  ],
+  "2026-03-13": [
+   0,
+   1
+  ],
+  "2026-03-14": [
+   0,
+   1
+  ],
+  "2026-03-15": [
+   0,
+   1
+  ],
+  "2026-03-17": [
+   0,
+   1
+  ],
+  "2026-03-18": [
+   0,
+   1
+  ],
+  "2026-03-20": [
+   0,
+   1
+  ],
+  "2026-03-24": [
+   0,
+   1
+  ],
+  "2026-03-26": [
+   0,
+   1
+  ],
+  "2026-03-27": [
+   0,
+   1
+  ],
+  "2026-03-31": [
+   0,
+   1
+  ],
+  "2026-04-02": [
+   0,
+   1
+  ],
+  "2026-04-03": [
+   0,
+   2
+  ],
+  "2026-04-08": [
+   0,
+   1
+  ],
+  "2026-04-10": [
+   0,
+   2
+  ],
+  "2026-04-14": [
+   0,
+   1
+  ],
+  "2026-04-15": [
+   0,
+   1
+  ],
+  "2026-04-17": [
+   0,
+   1
+  ],
+  "2026-04-20": [
+   0,
+   1
+  ],
+  "2026-04-22": [
+   0,
+   1
+  ],
+  "2026-04-24": [
+   0,
+   2
+  ],
+  "2026-04-30": [
+   0,
+   1
+  ],
+  "2026-05-01": [
+   0,
+   1
+  ],
+  "2026-05-06": [
+   0,
+   1
+  ],
+  "2026-05-08": [
+   0,
+   1
+  ],
+  "2026-05-15": [
+   0,
+   1
+  ],
+  "2026-05-20": [
+   0,
+   1
+  ],
+  "2026-05-22": [
+   0,
+   3
+  ],
+  "2026-05-28": [
+   0,
+   2
+  ],
+  "2026-05-29": [
+   0,
+   2
+  ],
+  "2026-06-02": [
+   0,
+   1
+  ],
+  "2026-06-05": [
+   0,
+   1
+  ],
+  "2026-06-10": [
+   0,
+   1
+  ],
+  "2026-06-12": [
+   0,
+   2
+  ],
+  "2026-06-14": [
+   0,
+   1
+  ],
+  "2026-06-15": [
+   0,
+   1
+  ],
+  "2026-06-18": [
+   0,
+   1
+  ],
+  "2026-06-19": [
+   0,
+   2
+  ],
+  "2026-06-22": [
+   0,
+   1
+  ],
+  "2026-06-24": [
+   0,
+   1
+  ],
+  "2026-06-26": [
+   0,
+   1
+  ],
+  "2026-07-03": [
+   0,
+   1
+  ],
+  "2026-07-06": [
+   0,
+   1
+  ],
+  "2026-07-08": [
+   0,
+   1
+  ],
+  "2026-07-10": [
+   0,
+   1
+  ],
+  "2026-07-17": [
+   0,
+   1
+  ],
+  "2026-07-24": [
+   0,
+   1
+  ],
+  "2026-07-28": [
+   0,
+   1
+  ],
+  "2026-07-31": [
+   0,
+   1
+  ],
+  "2026-08-17": [
+   0,
+   1
+  ],
+  "2026-08-21": [
+   0,
+   3
+  ],
+  "2026-08-24": [
+   0,
+   1
+  ],
+  "2026-08-28": [
+   0,
+   1
+  ],
+  "2026-09-03": [
+   0,
+   1
+  ],
+  "2026-09-04": [
+   0,
+   1
+  ],
+  "2026-09-11": [
+   0,
+   1
+  ],
+  "2026-09-18": [
+   0,
+   2
+  ],
+  "2026-09-20": [
+   0,
+   1
+  ],
+  "2026-09-21": [
+   0,
+   1
+  ],
+  "2026-09-25": [
+   0,
+   2
+  ],
+  "2026-09-28": [
+   0,
+   1
+  ],
+  "2026-10-03": [
+   0,
+   1
+  ],
+  "2026-10-09": [
+   0,
+   3
+  ],
+  "2026-10-10": [
+   0,
+   1
+  ],
+  "2026-10-16": [
+   0,
+   1
+  ],
+  "2026-10-23": [
+   0,
+   1
+  ],
+  "2026-10-30": [
+   0,
+   1
+  ],
+  "2026-11-06": [
+   0,
+   1
+  ],
+  "2026-11-11": [
+   0,
+   1
+  ],
+  "2026-11-13": [
+   0,
+   1
+  ],
+  "2026-11-17": [
+   0,
+   1
+  ],
+  "2026-11-18": [
+   0,
+   7
+  ],
+  "2026-11-19": [
+   0,
+   1
+  ],
+  "2026-11-20": [
+   0,
+   1
+  ],
+  "2026-11-21": [
+   0,
+   1
+  ],
+  "2026-11-25": [
+   0,
+   1
+  ],
+  "2026-11-27": [
+   0,
+   1
+  ],
+  "2026-11-28": [
+   0,
+   9
+  ],
+  "2026-12-01": [
+   0,
+   2
+  ],
+  "2026-12-02": [
+   0,
+   1
+  ],
+  "2026-12-03": [
+   0,
+   1
+  ],
+  "2026-12-04": [
+   0,
+   2
+  ],
+  "2026-12-05": [
+   0,
+   1
+  ],
+  "2026-12-06": [
+   0,
+   1
+  ]
+ },
+ "hourly": [
+  2,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  21,
+  10,
+  2,
+  2,
+  5,
+  13,
+  9,
+  15,
+  19,
+  12,
+  5,
+  11,
+  7,
+  8
+ ],
+ "weekday": [
+  18,
+  14,
+  22,
+  11,
+  61,
+  14,
+  4
+ ],
+ "months": [
+  {
+   "month": "2026-01",
+   "events": 9,
+   "commits": 0,
+   "activeDays": 8,
+   "projects": [
+    {
+     "name": "会议纪要",
+     "events": 4
+    },
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "工作",
+     "events": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-01-02",
+     "kind": "save",
+     "project": "工作",
+     "cat": "word",
+     "text": "2026工作计划.docx"
+    },
+    {
+     "date": "2026-01-09",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0109-直播复盘.docx"
+    },
+    {
+     "date": "2026-01-19",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0119-年度规划.docx"
+    },
+    {
+     "date": "2026-01-29",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0129-年度规划.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-02",
+   "events": 8,
+   "commits": 0,
+   "activeDays": 6,
+   "projects": [
+    {
+     "name": "会议纪要",
+     "events": 3
+    },
+    {
+     "name": "周报",
+     "events": 2
+    },
+    {
+     "name": "工作",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-02-24",
+     "kind": "create",
+     "project": "培训",
+     "cat": "word",
+     "text": "新人培训手册.docx"
+    },
+    {
+     "date": "2026-02-24",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0224-跨部门对齐.docx"
+    },
+    {
+     "date": "2026-02-24",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0224-品牌评审.docx"
+    },
+    {
+     "date": "2026-02-25",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0225-供应商沟通.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-03",
+   "events": 23,
+   "commits": 0,
+   "activeDays": 16,
+   "projects": [
+    {
+     "name": "客户-云栖商城-品牌焕新",
+     "events": 11
+    },
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 4
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-03-02",
+     "kind": "create",
+     "project": "培训",
+     "cat": "ppt",
+     "text": "培训课件.pptx"
+    },
+    {
+     "date": "2026-03-11",
+     "kind": "create",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "excel",
+     "text": "报价单.xlsx"
+    },
+    {
+     "date": "2026-03-11",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0311-年度规划.docx"
+    },
+    {
+     "date": "2026-03-26",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0326-渠道沟通.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-04",
+   "events": 14,
+   "commits": 0,
+   "activeDays": 11,
+   "projects": [
+    {
+     "name": "客户-云栖商城-品牌焕新",
+     "events": 7
+    },
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 3
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-04-02",
+     "kind": "save",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "design",
+     "text": "主视觉.psd"
+    },
+    {
+     "date": "2026-04-08",
+     "kind": "save",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "ppt",
+     "text": "品牌焕新方案_v3.pptx"
+    },
+    {
+     "date": "2026-04-20",
+     "kind": "save",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "ppt",
+     "text": "品牌焕新方案_v4.pptx"
+    },
+    {
+     "date": "2026-04-30",
+     "kind": "save",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "pdf",
+     "text": "服务合同.pdf"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-05",
+   "events": 12,
+   "commits": 0,
+   "activeDays": 8,
+   "projects": [
+    {
+     "name": "周报",
+     "events": 5
+    },
+    {
+     "name": "会议纪要",
+     "events": 4
+    },
+    {
+     "name": "活动-618",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-05-06",
+     "kind": "save",
+     "project": "客户-云栖商城-品牌焕新",
+     "cat": "ppt",
+     "text": "品牌焕新方案_定稿.pptx"
+    },
+    {
+     "date": "2026-05-20",
+     "kind": "create",
+     "project": "活动-618",
+     "cat": "word",
+     "text": "618活动方案.docx"
+    },
+    {
+     "date": "2026-05-22",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0522-跨部门对齐.docx"
+    },
+    {
+     "date": "2026-05-28",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0528-品牌评审.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-06",
+   "events": 13,
+   "commits": 0,
+   "activeDays": 11,
+   "projects": [
+    {
+     "name": "活动-618",
+     "events": 7
+    },
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-06-10",
+     "kind": "create",
+     "project": "活动-618",
+     "cat": "word",
+     "text": "618直播脚本.docx"
+    },
+    {
+     "date": "2026-06-14",
+     "kind": "save",
+     "project": "活动-618",
+     "cat": "excel",
+     "text": "618活动排期.xlsx"
+    },
+    {
+     "date": "2026-06-18",
+     "kind": "create",
+     "project": "活动-618",
+     "cat": "excel",
+     "text": "618实时战报.xlsx"
+    },
+    {
+     "date": "2026-06-22",
+     "kind": "create",
+     "project": "活动-618",
+     "cat": "ppt",
+     "text": "618复盘.pptx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-07",
+   "events": 8,
+   "commits": 0,
+   "activeDays": 8,
+   "projects": [
+    {
+     "name": "周报",
+     "events": 5
+    },
+    {
+     "name": "预算",
+     "events": 2
+    },
+    {
+     "name": "会议纪要",
+     "events": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-07-03",
+     "kind": "save",
+     "project": "周报",
+     "cat": "word",
+     "text": "林夕-周报-0703.docx"
+    },
+    {
+     "date": "2026-07-06",
+     "kind": "create",
+     "project": "预算",
+     "cat": "excel",
+     "text": "预算_调整版.xlsx"
+    },
+    {
+     "date": "2026-07-17",
+     "kind": "save",
+     "project": "周报",
+     "cat": "word",
+     "text": "林夕-周报-0717.docx"
+    },
+    {
+     "date": "2026-07-31",
+     "kind": "save",
+     "project": "周报",
+     "cat": "word",
+     "text": "林夕-周报-0731.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-08",
+   "events": 6,
+   "commits": 0,
+   "activeDays": 4,
+   "projects": [
+    {
+     "name": "会议纪要",
+     "events": 4
+    },
+    {
+     "name": "周报",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-08-17",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0817-品牌评审.docx"
+    },
+    {
+     "date": "2026-08-21",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0821-供应商沟通.docx"
+    },
+    {
+     "date": "2026-08-21",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0821-品牌评审.docx"
+    },
+    {
+     "date": "2026-08-24",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0824-直播复盘.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-09",
+   "events": 10,
+   "commits": 0,
+   "activeDays": 8,
+   "projects": [
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 3
+    },
+    {
+     "name": "工作",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-09-03",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0903-预算评审.docx"
+    },
+    {
+     "date": "2026-09-18",
+     "kind": "create",
+     "project": "工作",
+     "cat": "excel",
+     "text": "中秋礼盒采购清单.xlsx"
+    },
+    {
+     "date": "2026-09-20",
+     "kind": "save",
+     "project": "个人",
+     "cat": "note",
+     "text": "读书笔记.md"
+    },
+    {
+     "date": "2026-09-21",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "0921-品牌评审.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-10",
+   "events": 8,
+   "commits": 0,
+   "activeDays": 6,
+   "projects": [
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "预算",
+     "events": 3
+    },
+    {
+     "name": "会议纪要",
+     "events": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-10-03",
+     "kind": "save",
+     "project": "预算",
+     "cat": "excel",
+     "text": "2026预算.xlsx"
+    },
+    {
+     "date": "2026-10-09",
+     "kind": "create",
+     "project": "预算",
+     "cat": "excel",
+     "text": "Q3预算复盘.xlsx"
+    },
+    {
+     "date": "2026-10-09",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "1009-内容排期.docx"
+    },
+    {
+     "date": "2026-10-23",
+     "kind": "save",
+     "project": "周报",
+     "cat": "word",
+     "text": "林夕-周报-1023.docx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-11",
+   "events": 25,
+   "commits": 0,
+   "activeDays": 11,
+   "projects": [
+    {
+     "name": "2026年终汇报",
+     "events": 19
+    },
+    {
+     "name": "周报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 2
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-11-11",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "1111-品牌评审.docx"
+    },
+    {
+     "date": "2026-11-17",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "1117-直播复盘.docx"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "ppt",
+     "text": "年终汇报.pptx"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "create",
+     "project": "2026年终汇报",
+     "cat": "excel",
+     "text": "年终数据.xlsx"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-12",
+   "events": 8,
+   "commits": 0,
+   "activeDays": 6,
+   "projects": [
+    {
+     "name": "2026年终汇报",
+     "events": 4
+    },
+    {
+     "name": "会议纪要",
+     "events": 2
+    },
+    {
+     "name": "周报",
+     "events": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "1201-供应商沟通.docx"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "excel",
+     "text": "年终数据.xlsx"
+    },
+    {
+     "date": "2026-12-04",
+     "kind": "save",
+     "project": "会议纪要",
+     "cat": "word",
+     "text": "1204-年度规划.docx"
+    },
+    {
+     "date": "2026-12-06",
+     "kind": "save",
+     "project": "个人",
+     "cat": "note",
+     "text": "2027想做的事.md"
+    }
+   ],
+   "future": false
+  }
+ ],
+ "weeks": {
+  "2025-12-29": {
+   "project": "工作",
+   "text": "2026工作计划.docx",
+   "kind": "save"
+  },
+  "2026-01-05": {
+   "project": "会议纪要",
+   "text": "0109-直播复盘.docx",
+   "kind": "save"
+  },
+  "2026-01-12": {
+   "project": "周报",
+   "text": "林夕-周报-0116.docx",
+   "kind": "save"
+  },
+  "2026-01-19": {
+   "project": "会议纪要",
+   "text": "0119-年度规划.docx",
+   "kind": "save"
+  },
+  "2026-01-26": {
+   "project": "会议纪要",
+   "text": "0129-年度规划.docx",
+   "kind": "save"
+  },
+  "2026-02-02": {
+   "project": "周报",
+   "text": "林夕-周报-0206.docx",
+   "kind": "save"
+  },
+  "2026-02-09": {
+   "project": "工作",
+   "text": "春节值班表.xlsx",
+   "kind": "create"
+  },
+  "2026-02-16": {
+   "project": "工作",
+   "text": "春节值班表.xlsx",
+   "kind": "save"
+  },
+  "2026-02-23": {
+   "project": "会议纪要",
+   "text": "0224-品牌评审.docx",
+   "kind": "save"
+  },
+  "2026-03-02": {
+   "project": "培训",
+   "text": "新人培训手册.docx",
+   "kind": "save"
+  },
+  "2026-03-09": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "报价单.xlsx",
+   "kind": "create"
+  },
+  "2026-03-16": {
+   "project": "会议纪要",
+   "text": "部门通讯录.xlsx",
+   "kind": "save"
+  },
+  "2026-03-23": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "0326-渠道沟通.docx",
+   "kind": "save"
+  },
+  "2026-03-30": {
+   "project": "会议纪要",
+   "text": "0403-内容排期.docx",
+   "kind": "save"
+  },
+  "2026-04-06": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "品牌焕新方案_v3.pptx",
+   "kind": "save"
+  },
+  "2026-04-13": {
+   "project": "会议纪要",
+   "text": "海报_v2.png",
+   "kind": "save"
+  },
+  "2026-04-20": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "0424-跨部门对齐.docx",
+   "kind": "save"
+  },
+  "2026-04-27": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "服务合同.pdf",
+   "kind": "save"
+  },
+  "2026-05-04": {
+   "project": "客户-云栖商城-品牌焕新",
+   "text": "品牌焕新方案_定稿.pptx",
+   "kind": "save"
+  },
+  "2026-05-11": {
+   "project": "周报",
+   "text": "林夕-周报-0515.docx",
+   "kind": "save"
+  },
+  "2026-05-18": {
+   "project": "活动-618",
+   "text": "0522-跨部门对齐.docx",
+   "kind": "save"
+  },
+  "2026-05-25": {
+   "project": "会议纪要",
+   "text": "0528-品牌评审.docx",
+   "kind": "save"
+  },
+  "2026-06-01": {
+   "project": "会议纪要",
+   "text": "林夕-周报-0605.docx",
+   "kind": "save"
+  },
+  "2026-06-08": {
+   "project": "活动-618",
+   "text": "618活动排期.xlsx",
+   "kind": "save"
+  },
+  "2026-06-15": {
+   "project": "活动-618",
+   "text": "618实时战报.xlsx",
+   "kind": "create"
+  },
+  "2026-06-22": {
+   "project": "活动-618",
+   "text": "618复盘.pptx",
+   "kind": "create"
+  },
+  "2026-06-29": {
+   "project": "周报",
+   "text": "林夕-周报-0703.docx",
+   "kind": "save"
+  },
+  "2026-07-06": {
+   "project": "预算",
+   "text": "预算_调整版.xlsx",
+   "kind": "create"
+  },
+  "2026-07-13": {
+   "project": "周报",
+   "text": "林夕-周报-0717.docx",
+   "kind": "save"
+  },
+  "2026-07-20": {
+   "project": "周报",
+   "text": "林夕-周报-0724.docx",
+   "kind": "save"
+  },
+  "2026-07-27": {
+   "project": "会议纪要",
+   "text": "林夕-周报-0731.docx",
+   "kind": "save"
+  },
+  "2026-08-17": {
+   "project": "会议纪要",
+   "text": "0821-供应商沟通.docx",
+   "kind": "save"
+  },
+  "2026-08-24": {
+   "project": "会议纪要",
+   "text": "0824-直播复盘.docx",
+   "kind": "save"
+  },
+  "2026-08-31": {
+   "project": "会议纪要",
+   "text": "0903-预算评审.docx",
+   "kind": "save"
+  },
+  "2026-09-07": {
+   "project": "周报",
+   "text": "林夕-周报-0911.docx",
+   "kind": "save"
+  },
+  "2026-09-14": {
+   "project": "工作",
+   "text": "读书笔记.md",
+   "kind": "save"
+  },
+  "2026-09-21": {
+   "project": "会议纪要",
+   "text": "中秋礼盒采购清单.xlsx",
+   "kind": "save"
+  },
+  "2026-09-28": {
+   "project": "会议纪要",
+   "text": "2026预算.xlsx",
+   "kind": "save"
+  },
+  "2026-10-05": {
+   "project": "预算",
+   "text": "1009-内容排期.docx",
+   "kind": "save"
+  },
+  "2026-10-12": {
+   "project": "周报",
+   "text": "林夕-周报-1016.docx",
+   "kind": "save"
+  },
+  "2026-10-19": {
+   "project": "周报",
+   "text": "林夕-周报-1023.docx",
+   "kind": "save"
+  },
+  "2026-10-26": {
+   "project": "周报",
+   "text": "林夕-周报-1030.docx",
+   "kind": "save"
+  },
+  "2026-11-02": {
+   "project": "周报",
+   "text": "林夕-周报-1106.docx",
+   "kind": "save"
+  },
+  "2026-11-09": {
+   "project": "会议纪要",
+   "text": "1111-品牌评审.docx",
+   "kind": "save"
+  },
+  "2026-11-16": {
+   "project": "2026年终汇报",
+   "text": "年终汇报.pptx",
+   "kind": "save"
+  },
+  "2026-11-23": {
+   "project": "2026年终汇报",
+   "text": "年终汇报_最终版.pptx",
+   "kind": "save"
+  },
+  "2026-11-30": {
+   "project": "2026年终汇报",
+   "text": "年终汇报_最终版_真的最终版.pptx",
+   "kind": "save"
+  }
+ },
+ "mix": [
+  {
+   "key": "word",
+   "label": "文档",
+   "count": 83,
+   "color": "#2B579A"
+  },
+  {
+   "key": "ppt",
+   "label": "PPT",
+   "count": 27,
+   "color": "#D24726"
+  },
+  {
+   "key": "excel",
+   "label": "表格",
+   "count": 19,
+   "color": "#217346"
+  },
+  {
+   "key": "image",
+   "label": "图片",
+   "count": 11,
+   "color": "#F5A623"
+  },
+  {
+   "key": "note",
+   "label": "笔记",
+   "count": 2,
+   "color": "#8E8E93"
+  },
+  {
+   "key": "design",
+   "label": "设计稿",
+   "count": 1,
+   "color": "#A259FF"
+  },
+  {
+   "key": "pdf",
+   "label": "PDF",
+   "count": 1,
+   "color": "#E2574C"
+  }
+ ],
+ "categories": [],
+ "languages": [],
+ "moments": {
+  "first": {
+   "kind": "save",
+   "date": "2026-01-02",
+   "time": "11:05",
+   "weekday": 4,
+   "hour": 11,
+   "project": "工作",
+   "cat": "word",
+   "file": "2026工作计划.docx",
+   "name": "2026工作计划.docx",
+   "files": 1
+  },
+  "last": {
+   "kind": "save",
+   "date": "2026-12-06",
+   "time": "23:10",
+   "weekday": 6,
+   "hour": 23,
+   "project": "个人",
+   "cat": "note",
+   "file": "2027想做的事.md",
+   "name": "2027想做的事.md",
+   "files": 1
+  },
+  "latestNight": {
+   "kind": "save",
+   "date": "2026-12-05",
+   "time": "02:16",
+   "weekday": 5,
+   "hour": 2,
+   "project": "2026年终汇报",
+   "cat": "ppt",
+   "file": "年终汇报_最终版_真的最终版_打死不改版.pptx",
+   "name": "年终汇报_最终版_真的最终版_打死不改版.pptx",
+   "files": 1
+  },
+  "earliestMorning": null,
+  "busiestDay": {
+   "date": "2026-11-28",
+   "weekday": 5,
+   "count": 9,
+   "commits": 0,
+   "first": "09:40",
+   "last": "23:56",
+   "projects": [
+    "2026年终汇报"
+   ],
+   "items": [
+    {
+     "time": "09:40",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表1.png"
+    },
+    {
+     "time": "10:25",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表2.png"
+    },
+    {
+     "time": "11:50",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表3.png"
+    },
+    {
+     "time": "14:10",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表4.png"
+    },
+    {
+     "time": "15:35",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表5.png"
+    },
+    {
+     "time": "16:50",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表6.png"
+    },
+    {
+     "time": "19:15",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表7.png"
+    },
+    {
+     "time": "21:05",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "image",
+     "text": "图表8.png"
+    },
+    {
+     "time": "23:56",
+     "kind": "save",
+     "project": "2026年终汇报",
+     "cat": "ppt",
+     "text": "年终汇报_最终版.pptx"
+    }
+   ]
+  },
+  "bugBattle": null,
+  "teamNight": null,
+  "streak": {
+   "days": 7,
+   "start": "2026-03-09",
+   "end": "2026-03-15",
+   "projects": [
+    "客户-云栖商城-品牌焕新",
+    "培训"
+   ]
+  },
+  "break": {
+   "days": 16,
+   "start": "2026-08-01",
+   "end": "2026-08-16"
+  },
+  "comeback": {
+   "kind": "save",
+   "date": "2026-08-17",
+   "time": "15:55",
+   "weekday": 0,
+   "hour": 15,
+   "project": "会议纪要",
+   "cat": "word",
+   "file": "0817-品牌评审.docx",
+   "name": "0817-品牌评审.docx",
+   "files": 1
+  },
+  "milestones": {
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-09-21",
+     "time": "11:38",
+     "weekday": 0,
+     "hour": 11,
+     "project": "会议纪要",
+     "cat": "word",
+     "file": "0921-品牌评审.docx",
+     "name": "0921-品牌评审.docx",
+     "files": 1,
+     "n": 100,
+     "unit": "event"
+    }
+   ]
+  },
+  "yearAgo": null
+ },
+ "nightTop": [
+  {
+   "kind": "save",
+   "date": "2026-12-05",
+   "time": "02:16",
+   "weekday": 5,
+   "hour": 2,
+   "project": "2026年终汇报",
+   "cat": "ppt",
+   "file": "年终汇报_最终版_真的最终版_打死不改版.pptx",
+   "name": "年终汇报_最终版_真的最终版_打死不改版.pptx",
+   "files": 1
+  },
+  {
+   "kind": "save",
+   "date": "2026-12-03",
+   "time": "00:47",
+   "weekday": 3,
+   "hour": 0,
+   "project": "2026年终汇报",
+   "cat": "ppt",
+   "file": "年终汇报_最终版_真的最终版.pptx",
+   "name": "年终汇报_最终版_真的最终版.pptx",
+   "files": 1
+  },
+  {
+   "kind": "save",
+   "date": "2026-06-19",
+   "time": "00:32",
+   "weekday": 4,
+   "hour": 0,
+   "project": "活动-618",
+   "cat": "excel",
+   "file": "618实时战报.xlsx",
+   "name": "618实时战报.xlsx",
+   "files": 1
+  },
+  {
+   "kind": "save",
+   "date": "2026-11-28",
+   "time": "23:56",
+   "weekday": 5,
+   "hour": 23,
+   "project": "2026年终汇报",
+   "cat": "ppt",
+   "file": "年终汇报_最终版.pptx",
+   "name": "年终汇报_最终版.pptx",
+   "files": 1
+  },
+  {
+   "kind": "save",
+   "date": "2026-06-14",
+   "time": "23:20",
+   "weekday": 6,
+   "hour": 23,
+   "project": "活动-618",
+   "cat": "excel",
+   "file": "618活动排期.xlsx",
+   "name": "618活动排期.xlsx",
+   "files": 1
+  },
+  {
+   "kind": "save",
+   "date": "2026-06-19",
+   "time": "23:19",
+   "weekday": 4,
+   "hour": 23,
+   "project": "周报",
+   "cat": "word",
+   "file": "林夕-周报-0619.docx",
+   "name": "林夕-周报-0619.docx",
+   "files": 1
+  }
+ ],
+ "holidays": [
+  {
+   "name": "除夕",
+   "date": "2026-02-16",
+   "weekday": 0,
+   "count": 1,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-02-16",
+     "time": "20:05",
+     "weekday": 0,
+     "hour": 20,
+     "project": "工作",
+     "cat": "excel",
+     "file": "春节值班表.xlsx",
+     "name": "春节值班表.xlsx",
+     "files": 1
+    }
+   ]
+  },
+  {
+   "name": "中秋节",
+   "date": "2026-09-25",
+   "weekday": 4,
+   "count": 2,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-09-25",
+     "time": "17:49",
+     "weekday": 4,
+     "hour": 17,
+     "project": "周报",
+     "cat": "word",
+     "file": "林夕-周报-0925.docx",
+     "name": "林夕-周报-0925.docx",
+     "files": 1
+    },
+    {
+     "kind": "save",
+     "date": "2026-09-25",
+     "time": "21:30",
+     "weekday": 4,
+     "hour": 21,
+     "project": "工作",
+     "cat": "excel",
+     "file": "中秋礼盒采购清单.xlsx",
+     "name": "中秋礼盒采购清单.xlsx",
+     "files": 1
+    }
+   ]
+  },
+  {
+   "name": "端午节",
+   "date": "2026-06-19",
+   "weekday": 4,
+   "count": 2,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-06-19",
+     "time": "00:32",
+     "weekday": 4,
+     "hour": 0,
+     "project": "活动-618",
+     "cat": "excel",
+     "file": "618实时战报.xlsx",
+     "name": "618实时战报.xlsx",
+     "files": 1
+    },
+    {
+     "kind": "save",
+     "date": "2026-06-19",
+     "time": "23:19",
+     "weekday": 4,
+     "hour": 23,
+     "project": "周报",
+     "cat": "word",
+     "file": "林夕-周报-0619.docx",
+     "name": "林夕-周报-0619.docx",
+     "files": 1
+    }
+   ]
+  },
+  {
+   "name": "劳动节",
+   "date": "2026-05-01",
+   "weekday": 4,
+   "count": 1,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-05-01",
+     "time": "19:10",
+     "weekday": 4,
+     "hour": 19,
+     "project": "周报",
+     "cat": "word",
+     "file": "林夕-周报-0501.docx",
+     "name": "林夕-周报-0501.docx",
+     "files": 1
+    }
+   ]
+  },
+  {
+   "name": "双十一",
+   "date": "2026-11-11",
+   "weekday": 2,
+   "count": 1,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-11-11",
+     "time": "15:15",
+     "weekday": 2,
+     "hour": 15,
+     "project": "会议纪要",
+     "cat": "word",
+     "file": "1111-品牌评审.docx",
+     "name": "1111-品牌评审.docx",
+     "files": 1
+    }
+   ]
+  },
+  {
+   "name": "国庆假期",
+   "date": "2026-10-03",
+   "weekday": 5,
+   "count": 1,
+   "items": [
+    {
+     "kind": "save",
+     "date": "2026-10-03",
+     "time": "15:20",
+     "weekday": 5,
+     "hour": 15,
+     "project": "预算",
+     "cat": "excel",
+     "file": "2026预算.xlsx",
+     "name": "2026预算.xlsx",
+     "files": 1
+    }
+   ]
+  }
+ ],
+ "topFiles": [],
+ "keywords": [
+  [
+   "品牌",
+   7
+  ],
+  [
+   "复盘",
+   5
+  ],
+  [
+   "排期",
+   4
+  ],
+  [
+   "规划",
+   4
+  ],
+  [
+   "预算",
+   4
+  ],
+  [
+   "直播",
+   4
+  ],
+  [
+   "供应商",
+   3
+  ],
+  [
+   "年终",
+   2
+  ],
+  [
+   "培训",
+   2
+  ],
+  [
+   "方案",
+   2
+  ],
+  [
+   "活动",
+   2
+  ]
+ ],
+ "emotional": [],
+ "lazy": [],
+ "teammates": [
+  {
+   "name": "王总",
+   "kind": "human",
+   "commits": 0,
+   "pair": 0,
+   "docs": 2,
+   "sharedDays": 0,
+   "projects": [
+    "2026年终汇报",
+    "预算"
+   ]
+  },
+  {
+   "name": "小李",
+   "kind": "human",
+   "commits": 0,
+   "pair": 0,
+   "docs": 1,
+   "sharedDays": 0,
+   "projects": [
+    "客户-云栖商城-品牌焕新"
+   ]
+  },
+  {
+   "name": "Lisa",
+   "kind": "human",
+   "commits": 0,
+   "pair": 0,
+   "docs": 1,
+   "sharedDays": 0,
+   "projects": [
+    "客户-云栖商城-品牌焕新"
+   ]
+  },
+  {
+   "name": "阿杰",
+   "kind": "human",
+   "commits": 0,
+   "pair": 0,
+   "docs": 1,
+   "sharedDays": 0,
+   "projects": [
+    "活动-618"
+   ]
+  }
+ ],
+ "aiPartners": [],
+ "docs": {
+  "touched": 106,
+  "created": 24,
+  "types": [
+   {
+    "key": "word",
+    "label": "文档",
+    "count": 80,
+    "color": "#2B579A"
+   },
+   {
+    "key": "ppt",
+    "label": "PPT",
+    "count": 14,
+    "color": "#D24726"
+   },
+   {
+    "key": "excel",
+    "label": "表格",
+    "count": 11,
+    "color": "#217346"
+   },
+   {
+    "key": "image",
+    "label": "图片",
+    "count": 11,
+    "color": "#F5A623"
+   },
+   {
+    "key": "note",
+    "label": "笔记",
+    "count": 2,
+    "color": "#8E8E93"
+   },
+   {
+    "key": "design",
+    "label": "设计稿",
+    "count": 1,
+    "color": "#A259FF"
+   },
+   {
+    "key": "pdf",
+    "label": "PDF",
+    "count": 1,
+    "color": "#E2574C"
+   }
+  ],
+  "words": 128734,
+  "pages": 251,
+  "slides": 490,
+  "sheets": 11,
+  "pdfs": 1,
+  "pdfPages": 12,
+  "editMinutes": 14349,
+  "finals": 9,
+  "families": [
+   {
+    "project": "2026年终汇报",
+    "cat": "ppt",
+    "count": 7,
+    "name": "年终汇报",
+    "files": [
+     "年终汇报.pptx",
+     "年终汇报_v2.pptx",
+     "年终汇报_修改.pptx",
+     "年终汇报_最终版.pptx",
+     "年终汇报_最终版2.pptx",
+     "年终汇报_最终版_真的最终版.pptx",
+     "年终汇报_最终版_真的最终版_打死不改版.pptx"
+    ],
+    "first": "2026-11-18",
+    "last": "2026-12-05",
+    "finals": 7
+   },
+   {
+    "project": "客户-云栖商城-品牌焕新",
+    "cat": "ppt",
+    "count": 5,
+    "name": "品牌焕新方案",
+    "files": [
+     "品牌焕新方案_v1.pptx",
+     "品牌焕新方案_v2.pptx",
+     "品牌焕新方案_v3.pptx",
+     "品牌焕新方案_v4.pptx",
+     "品牌焕新方案_定稿.pptx"
+    ],
+    "first": "2026-03-10",
+    "last": "2026-05-06",
+    "finals": 1
+   },
+   {
+    "project": "客户-云栖商城-品牌焕新",
+    "cat": "image",
+    "count": 3,
+    "name": "海报",
+    "files": [
+     "海报_v1.png",
+     "海报_v2.png",
+     "海报_终稿.png"
+    ],
+    "first": "2026-04-10",
+    "last": "2026-04-22",
+    "finals": 1
+   },
+   {
+    "project": "客户-云栖商城-品牌焕新",
+    "cat": "excel",
+    "count": 2,
+    "name": "报价单",
+    "files": [
+     "报价单.xlsx",
+     "报价单_修订.xlsx"
+    ],
+    "first": "2026-03-12",
+    "last": "2026-03-15",
+    "finals": 0
+   }
+  ],
+  "mostRevised": {
+   "name": "2026预算.xlsx",
+   "project": "预算",
+   "cat": "excel",
+   "revision": 87,
+   "editMin": 900,
+   "date": "2026-10-03"
+  },
+  "longestEdit": {
+   "name": "年终汇报_最终版_真的最终版_打死不改版.pptx",
+   "project": "2026年终汇报",
+   "cat": "ppt",
+   "revision": 47,
+   "editMin": 1090,
+   "date": "2026-12-05"
+  }
+ },
+ "traits": [
+  "many",
+  "new",
+  "versions",
+  "team",
+  "rest"
+ ],
+ "projects": [
+  {
+   "id": "周报",
+   "name": "周报",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "文档",
+     "color": "#2B579A",
+     "share": 1.0
+    }
+   ],
+   "loc": 0,
+   "created": "2026-01-09",
+   "myFirst": "2026-01-09",
+   "myLast": "2026-12-04",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 43,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 43,
+   "monthly": [
+    4,
+    2,
+    4,
+    4,
+    5,
+    4,
+    5,
+    2,
+    4,
+    4,
+    4,
+    1
+   ],
+   "docs": 43,
+   "files": 43,
+   "docWords": 47982,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "林夕-周报-1204.docx",
+    "林夕-周报-1127.docx",
+    "林夕-周报-1120.docx",
+    "林夕-周报-1113.docx",
+    "林夕-周报-1106.docx",
+    "林夕-周报-1030.docx"
+   ]
+  },
+  {
+   "id": "会议纪要",
+   "name": "会议纪要",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "文档",
+     "color": "#2B579A",
+     "share": 1.0
+    }
+   ],
+   "loc": 0,
+   "created": "2026-01-09",
+   "myFirst": "2026-01-09",
+   "myLast": "2026-12-04",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 33,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 30,
+   "monthly": [
+    4,
+    3,
+    4,
+    3,
+    4,
+    2,
+    1,
+    4,
+    3,
+    1,
+    2,
+    2
+   ],
+   "docs": 33,
+   "files": 33,
+   "docWords": 38432,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "1204-年度规划.docx",
+    "1201-供应商沟通.docx",
+    "1117-直播复盘.docx",
+    "1111-品牌评审.docx",
+    "1009-内容排期.docx",
+    "0928-周会.docx"
+   ]
+  },
+  {
+   "id": "2026年终汇报",
+   "name": "2026年终汇报",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "图片",
+     "color": "#F5A623",
+     "share": 0.5
+    },
+    {
+     "name": "PPT",
+     "color": "#D24726",
+     "share": 0.438
+    },
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 0.062
+    }
+   ],
+   "loc": 0,
+   "created": "2026-11-18",
+   "myFirst": "2026-11-18",
+   "myLast": "2026-12-05",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 23,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 9,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    19,
+    4
+   ],
+   "docs": 8,
+   "files": 16,
+   "docWords": 0,
+   "slides": 248,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "年终汇报_最终版_真的最终版_打死不改版.pptx",
+    "年终汇报_最终版_真的最终版.pptx",
+    "年终数据.xlsx",
+    "年终汇报_最终版2.pptx",
+    "年终汇报_最终版.pptx",
+    "图表8.png"
+   ]
+  },
+  {
+   "id": "客户-云栖商城-品牌焕新",
+   "name": "客户-云栖商城-品牌焕新",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "PPT",
+     "color": "#D24726",
+     "share": 0.417
+    },
+    {
+     "name": "图片",
+     "color": "#F5A623",
+     "share": 0.25
+    },
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 0.167
+    },
+    {
+     "name": "设计稿",
+     "color": "#A259FF",
+     "share": 0.083
+    }
+   ],
+   "loc": 0,
+   "created": "2026-03-05",
+   "myFirst": "2026-03-10",
+   "myLast": "2026-05-06",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 19,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 15,
+   "monthly": [
+    0,
+    0,
+    11,
+    7,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 8,
+   "files": 12,
+   "docWords": 0,
+   "slides": 160,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "品牌焕新方案_定稿.pptx",
+    "服务合同.pdf",
+    "海报_终稿.png",
+    "品牌焕新方案_v4.pptx",
+    "海报_v2.png",
+    "海报_v1.png"
+   ]
+  },
+  {
+   "id": "活动-618",
+   "name": "活动-618",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "文档",
+     "color": "#2B579A",
+     "share": 0.4
+    },
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 0.4
+    },
+    {
+     "name": "PPT",
+     "color": "#D24726",
+     "share": 0.2
+    }
+   ],
+   "loc": 0,
+   "created": "2026-05-22",
+   "myFirst": "2026-05-22",
+   "myLast": "2026-06-24",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 9,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 9,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 5,
+   "files": 5,
+   "docWords": 12000,
+   "slides": 22,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "618复盘.pptx",
+    "618实时战报.xlsx",
+    "618活动排期.xlsx",
+    "618直播脚本.docx",
+    "618活动方案.docx"
+   ]
+  },
+  {
+   "id": "工作（散落文件）",
+   "name": "工作",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 0.75
+    },
+    {
+     "name": "文档",
+     "color": "#2B579A",
+     "share": 0.25
+    }
+   ],
+   "loc": 0,
+   "created": "2026-01-02",
+   "myFirst": "2026-01-02",
+   "myLast": "2026-09-25",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 6,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 6,
+   "monthly": [
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "docs": 4,
+   "files": 4,
+   "docWords": 2300,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "中秋礼盒采购清单.xlsx",
+    "部门通讯录.xlsx",
+    "春节值班表.xlsx",
+    "2026工作计划.docx"
+   ]
+  },
+  {
+   "id": "预算",
+   "name": "预算",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 1.0
+    }
+   ],
+   "loc": 0,
+   "created": "2026-07-08",
+   "myFirst": "2026-07-08",
+   "myLast": "2026-10-10",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 5,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 5,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    3,
+    0,
+    0
+   ],
+   "docs": 3,
+   "files": 3,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "Q3预算复盘.xlsx",
+    "2026预算.xlsx",
+    "预算_调整版.xlsx"
+   ]
+  },
+  {
+   "id": "培训",
+   "name": "培训",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "PPT",
+     "color": "#D24726",
+     "share": 0.5
+    },
+    {
+     "name": "文档",
+     "color": "#2B579A",
+     "share": 0.5
+    }
+   ],
+   "loc": 0,
+   "created": "2026-03-06",
+   "myFirst": "2026-03-06",
+   "myLast": "2026-03-09",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 4,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 4,
+   "monthly": [
+    0,
+    1,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 2,
+   "files": 2,
+   "docWords": 23500,
+   "slides": 60,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "培训课件.pptx",
+    "新人培训手册.docx"
+   ]
+  },
+  {
+   "id": "个人",
+   "name": "个人",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "笔记",
+     "color": "#8E8E93",
+     "share": 1.0
+    }
+   ],
+   "loc": 0,
+   "created": "2026-09-20",
+   "myFirst": "2026-09-20",
+   "myLast": "2026-12-06",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 2,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 2,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "docs": 0,
+   "files": 2,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "2027想做的事.md",
+    "读书笔记.md"
+   ]
+  }
+ ],
+ "newProjects": [
+  {
+   "name": "工作",
+   "created": "2026-01-02",
+   "first": {
+    "kind": "save",
+    "date": "2026-01-02",
+    "time": "11:05",
+    "cat": "word",
+    "file": "2026工作计划.docx",
+    "name": "2026工作计划.docx"
+   }
+  },
+  {
+   "name": "会议纪要",
+   "created": "2026-01-09",
+   "first": {
+    "kind": "save",
+    "date": "2026-01-09",
+    "time": "11:20",
+    "cat": "word",
+    "file": "0109-直播复盘.docx",
+    "name": "0109-直播复盘.docx"
+   }
+  },
+  {
+   "name": "周报",
+   "created": "2026-01-09",
+   "first": {
+    "kind": "save",
+    "date": "2026-01-09",
+    "time": "19:01",
+    "cat": "word",
+    "file": "林夕-周报-0109.docx",
+    "name": "林夕-周报-0109.docx"
+   }
+  },
+  {
+   "name": "客户-云栖商城-品牌焕新",
+   "created": "2026-03-05",
+   "first": {
+    "kind": "save",
+    "date": "2026-03-10",
+    "time": "18:40",
+    "cat": "ppt",
+    "file": "品牌焕新方案_v1.pptx",
+    "name": "品牌焕新方案_v1.pptx"
+   }
+  },
+  {
+   "name": "培训",
+   "created": "2026-03-06",
+   "first": {
+    "kind": "save",
+    "date": "2026-03-06",
+    "time": "20:15",
+    "cat": "word",
+    "file": "新人培训手册.docx",
+    "name": "新人培训手册.docx"
+   }
+  },
+  {
+   "name": "活动-618",
+   "created": "2026-05-22",
+   "first": {
+    "kind": "save",
+    "date": "2026-05-22",
+    "time": "21:40",
+    "cat": "word",
+    "file": "618活动方案.docx",
+    "name": "618活动方案.docx"
+   }
+  },
+  {
+   "name": "预算",
+   "created": "2026-07-08",
+   "first": {
+    "kind": "save",
+    "date": "2026-07-08",
+    "time": "18:50",
+    "cat": "excel",
+    "file": "预算_调整版.xlsx",
+    "name": "预算_调整版.xlsx"
+   }
+  },
+  {
+   "name": "个人",
+   "created": "2026-09-20",
+   "first": {
+    "kind": "save",
+    "date": "2026-09-20",
+    "time": "22:40",
+    "cat": "note",
+    "file": "读书笔记.md",
+    "name": "读书笔记.md"
+   }
+  },
+  {
+   "name": "2026年终汇报",
+   "created": "2026-11-18",
+   "first": {
+    "kind": "save",
+    "date": "2026-11-18",
+    "time": "17:40",
+    "cat": "ppt",
+    "file": "年终汇报.pptx",
+    "name": "年终汇报.pptx"
+   }
+  }
+ ],
+ "oldProjects": [
+  {
+   "id": "2024-渠道拓展项目归档",
+   "name": "2024-渠道拓展项目归档",
+   "source": "files",
+   "description": "",
+   "readmeTitle": "",
+   "languages": [
+    {
+     "name": "PPT",
+     "color": "#D24726",
+     "share": 0.5
+    },
+    {
+     "name": "表格",
+     "color": "#217346",
+     "share": 0.5
+    }
+   ],
+   "loc": 0,
+   "created": "2024-05-20",
+   "myFirst": "2024-05-20",
+   "myLast": "2024-09-02",
+   "contributors": 1,
+   "remote": "",
+   "isNew": false,
+   "events": 0,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": []
+  }
+ ],
+ "career": {
+  "first": {
+   "kind": "save",
+   "date": "2024-05-20",
+   "project": "2024-渠道拓展项目归档",
+   "file": "渠道拓展方案.pptx",
+   "name": "渠道拓展方案.pptx"
+  },
+  "years": 3,
+  "commitsAll": 0,
+  "projectsAll": 10
+ },
+ "wealth": {
+  "yearLines": 0,
+  "yearLinesGit": 0,
+  "yearLinesFiles": 0,
+  "allLines": 0,
+  "allLinesGit": 0,
+  "allLinesFiles": 0,
+  "docWords": 128734,
+  "docPages": 251,
+  "slides": 490
+ }
+}

@@ -1,0 +1,3814 @@
+{
+ "version": "1.0.0",
+ "meta": {
+  "label": "2026",
+  "labelBig": "2026",
+  "labelSmall": "",
+  "nextLabel": "2027",
+  "since": "2026-01-01",
+  "until": "2026-12-31",
+  "today": "2026-12-09",
+  "end": "2026-12-09",
+  "daysTotal": 365,
+  "daysElapsed": 343,
+  "partial": true,
+  "persona": "code",
+  "verb": "提交",
+  "generatedAt": "2026-12-09T21:36:56+08:00",
+  "privateFiles": 0
+ },
+ "me": {
+  "name": "阿舟"
+ },
+ "totals": {
+  "events": 1176,
+  "commits": 1170,
+  "saves": 6,
+  "activeDays": 236,
+  "projects": 5,
+  "projectsAll": 9,
+  "newProjects": 2,
+  "linesAdded": 46031,
+  "linesDeleted": 43804,
+  "filesChanged": 40,
+  "nightEvents": 273,
+  "deepNightEvents": 113,
+  "weekendEvents": 105,
+  "weekendDays": 41,
+  "fixCommits": 374,
+  "featCommits": 374,
+  "tags": 11,
+  "aiCoauthored": 44,
+  "aiAuthored": 0
+ },
+ "prev": {
+  "since": "2025-01-01",
+  "until": "2025-12-31",
+  "commits": 507,
+  "activeDays": 138,
+  "linesAdded": 20354
+ },
+ "daily": {
+  "2026-01-02": [
+   3,
+   0
+  ],
+  "2026-01-04": [
+   2,
+   0
+  ],
+  "2026-01-05": [
+   6,
+   0
+  ],
+  "2026-01-06": [
+   2,
+   0
+  ],
+  "2026-01-07": [
+   3,
+   0
+  ],
+  "2026-01-08": [
+   7,
+   0
+  ],
+  "2026-01-09": [
+   8,
+   0
+  ],
+  "2026-01-12": [
+   8,
+   0
+  ],
+  "2026-01-13": [
+   3,
+   0
+  ],
+  "2026-01-14": [
+   4,
+   0
+  ],
+  "2026-01-15": [
+   2,
+   0
+  ],
+  "2026-01-16": [
+   8,
+   0
+  ],
+  "2026-01-19": [
+   4,
+   0
+  ],
+  "2026-01-20": [
+   5,
+   0
+  ],
+  "2026-01-21": [
+   7,
+   0
+  ],
+  "2026-01-22": [
+   2,
+   0
+  ],
+  "2026-01-23": [
+   9,
+   0
+  ],
+  "2026-01-24": [
+   2,
+   0
+  ],
+  "2026-01-25": [
+   3,
+   0
+  ],
+  "2026-01-26": [
+   5,
+   0
+  ],
+  "2026-01-27": [
+   1,
+   0
+  ],
+  "2026-01-28": [
+   12,
+   0
+  ],
+  "2026-01-29": [
+   2,
+   0
+  ],
+  "2026-01-30": [
+   5,
+   0
+  ],
+  "2026-01-31": [
+   1,
+   0
+  ],
+  "2026-02-03": [
+   10,
+   0
+  ],
+  "2026-02-04": [
+   10,
+   0
+  ],
+  "2026-02-05": [
+   7,
+   0
+  ],
+  "2026-02-06": [
+   7,
+   0
+  ],
+  "2026-02-07": [
+   1,
+   0
+  ],
+  "2026-02-09": [
+   5,
+   0
+  ],
+  "2026-02-10": [
+   5,
+   0
+  ],
+  "2026-02-11": [
+   3,
+   0
+  ],
+  "2026-02-12": [
+   4,
+   0
+  ],
+  "2026-02-13": [
+   3,
+   0
+  ],
+  "2026-02-16": [
+   1,
+   0
+  ],
+  "2026-02-19": [
+   1,
+   0
+  ],
+  "2026-02-24": [
+   2,
+   0
+  ],
+  "2026-02-25": [
+   8,
+   0
+  ],
+  "2026-02-26": [
+   4,
+   0
+  ],
+  "2026-02-27": [
+   1,
+   0
+  ],
+  "2026-03-02": [
+   4,
+   0
+  ],
+  "2026-03-03": [
+   6,
+   0
+  ],
+  "2026-03-04": [
+   9,
+   0
+  ],
+  "2026-03-05": [
+   6,
+   0
+  ],
+  "2026-03-06": [
+   5,
+   0
+  ],
+  "2026-03-07": [
+   5,
+   0
+  ],
+  "2026-03-08": [
+   4,
+   0
+  ],
+  "2026-03-09": [
+   8,
+   0
+  ],
+  "2026-03-10": [
+   6,
+   0
+  ],
+  "2026-03-11": [
+   6,
+   0
+  ],
+  "2026-03-12": [
+   5,
+   0
+  ],
+  "2026-03-13": [
+   3,
+   0
+  ],
+  "2026-03-14": [
+   7,
+   2
+  ],
+  "2026-03-15": [
+   5,
+   0
+  ],
+  "2026-03-16": [
+   5,
+   0
+  ],
+  "2026-03-17": [
+   7,
+   0
+  ],
+  "2026-03-18": [
+   5,
+   0
+  ],
+  "2026-03-19": [
+   5,
+   0
+  ],
+  "2026-03-20": [
+   8,
+   0
+  ],
+  "2026-03-21": [
+   5,
+   0
+  ],
+  "2026-03-22": [
+   3,
+   0
+  ],
+  "2026-03-23": [
+   8,
+   0
+  ],
+  "2026-03-24": [
+   8,
+   0
+  ],
+  "2026-03-25": [
+   9,
+   0
+  ],
+  "2026-03-26": [
+   5,
+   0
+  ],
+  "2026-03-27": [
+   7,
+   0
+  ],
+  "2026-03-28": [
+   2,
+   0
+  ],
+  "2026-03-30": [
+   4,
+   0
+  ],
+  "2026-03-31": [
+   3,
+   0
+  ],
+  "2026-04-01": [
+   8,
+   0
+  ],
+  "2026-04-02": [
+   7,
+   0
+  ],
+  "2026-04-03": [
+   2,
+   0
+  ],
+  "2026-04-06": [
+   5,
+   0
+  ],
+  "2026-04-07": [
+   8,
+   0
+  ],
+  "2026-04-09": [
+   11,
+   0
+  ],
+  "2026-04-10": [
+   7,
+   0
+  ],
+  "2026-04-11": [
+   1,
+   0
+  ],
+  "2026-04-13": [
+   3,
+   0
+  ],
+  "2026-04-14": [
+   3,
+   0
+  ],
+  "2026-04-15": [
+   2,
+   0
+  ],
+  "2026-04-16": [
+   2,
+   0
+  ],
+  "2026-04-17": [
+   10,
+   0
+  ],
+  "2026-04-20": [
+   8,
+   0
+  ],
+  "2026-04-21": [
+   1,
+   0
+  ],
+  "2026-04-22": [
+   6,
+   0
+  ],
+  "2026-04-23": [
+   6,
+   0
+  ],
+  "2026-04-24": [
+   8,
+   0
+  ],
+  "2026-04-27": [
+   7,
+   0
+  ],
+  "2026-04-28": [
+   5,
+   0
+  ],
+  "2026-04-29": [
+   2,
+   0
+  ],
+  "2026-04-30": [
+   6,
+   0
+  ],
+  "2026-05-02": [
+   1,
+   0
+  ],
+  "2026-05-06": [
+   6,
+   0
+  ],
+  "2026-05-07": [
+   3,
+   0
+  ],
+  "2026-05-08": [
+   4,
+   0
+  ],
+  "2026-05-09": [
+   1,
+   0
+  ],
+  "2026-05-11": [
+   2,
+   0
+  ],
+  "2026-05-12": [
+   7,
+   0
+  ],
+  "2026-05-13": [
+   2,
+   0
+  ],
+  "2026-05-14": [
+   2,
+   0
+  ],
+  "2026-05-15": [
+   5,
+   0
+  ],
+  "2026-05-16": [
+   4,
+   0
+  ],
+  "2026-05-17": [
+   1,
+   0
+  ],
+  "2026-05-18": [
+   7,
+   0
+  ],
+  "2026-05-19": [
+   7,
+   0
+  ],
+  "2026-05-20": [
+   4,
+   0
+  ],
+  "2026-05-21": [
+   7,
+   0
+  ],
+  "2026-05-22": [
+   4,
+   0
+  ],
+  "2026-05-23": [
+   1,
+   2
+  ],
+  "2026-05-24": [
+   2,
+   0
+  ],
+  "2026-05-25": [
+   6,
+   0
+  ],
+  "2026-05-26": [
+   3,
+   0
+  ],
+  "2026-05-27": [
+   4,
+   0
+  ],
+  "2026-05-31": [
+   4,
+   0
+  ],
+  "2026-06-01": [
+   7,
+   0
+  ],
+  "2026-06-02": [
+   4,
+   0
+  ],
+  "2026-06-03": [
+   1,
+   0
+  ],
+  "2026-06-05": [
+   8,
+   0
+  ],
+  "2026-06-06": [
+   4,
+   0
+  ],
+  "2026-06-08": [
+   4,
+   0
+  ],
+  "2026-06-09": [
+   4,
+   0
+  ],
+  "2026-06-10": [
+   9,
+   0
+  ],
+  "2026-06-11": [
+   4,
+   0
+  ],
+  "2026-06-12": [
+   3,
+   0
+  ],
+  "2026-06-13": [
+   1,
+   0
+  ],
+  "2026-06-14": [
+   3,
+   0
+  ],
+  "2026-06-15": [
+   8,
+   0
+  ],
+  "2026-06-16": [
+   1,
+   0
+  ],
+  "2026-06-17": [
+   3,
+   0
+  ],
+  "2026-06-18": [
+   10,
+   0
+  ],
+  "2026-06-19": [
+   8,
+   0
+  ],
+  "2026-06-20": [
+   5,
+   0
+  ],
+  "2026-06-22": [
+   6,
+   0
+  ],
+  "2026-06-23": [
+   7,
+   0
+  ],
+  "2026-06-25": [
+   7,
+   0
+  ],
+  "2026-06-29": [
+   6,
+   0
+  ],
+  "2026-06-30": [
+   7,
+   0
+  ],
+  "2026-07-01": [
+   3,
+   0
+  ],
+  "2026-07-02": [
+   7,
+   0
+  ],
+  "2026-07-03": [
+   4,
+   0
+  ],
+  "2026-07-06": [
+   9,
+   0
+  ],
+  "2026-07-07": [
+   3,
+   0
+  ],
+  "2026-07-08": [
+   7,
+   0
+  ],
+  "2026-07-09": [
+   5,
+   0
+  ],
+  "2026-07-10": [
+   3,
+   0
+  ],
+  "2026-07-11": [
+   2,
+   0
+  ],
+  "2026-07-14": [
+   8,
+   0
+  ],
+  "2026-07-15": [
+   4,
+   0
+  ],
+  "2026-07-16": [
+   9,
+   0
+  ],
+  "2026-07-17": [
+   9,
+   0
+  ],
+  "2026-07-18": [
+   1,
+   0
+  ],
+  "2026-07-20": [
+   5,
+   0
+  ],
+  "2026-07-21": [
+   10,
+   0
+  ],
+  "2026-07-22": [
+   1,
+   0
+  ],
+  "2026-07-26": [
+   4,
+   0
+  ],
+  "2026-07-27": [
+   2,
+   0
+  ],
+  "2026-07-29": [
+   4,
+   0
+  ],
+  "2026-07-30": [
+   3,
+   0
+  ],
+  "2026-08-01": [
+   1,
+   0
+  ],
+  "2026-08-02": [
+   3,
+   0
+  ],
+  "2026-08-19": [
+   7,
+   0
+  ],
+  "2026-08-20": [
+   10,
+   0
+  ],
+  "2026-08-21": [
+   7,
+   0
+  ],
+  "2026-08-22": [
+   1,
+   0
+  ],
+  "2026-08-24": [
+   3,
+   0
+  ],
+  "2026-08-25": [
+   5,
+   0
+  ],
+  "2026-08-26": [
+   4,
+   0
+  ],
+  "2026-08-27": [
+   2,
+   0
+  ],
+  "2026-08-28": [
+   4,
+   0
+  ],
+  "2026-08-29": [
+   1,
+   0
+  ],
+  "2026-08-31": [
+   3,
+   0
+  ],
+  "2026-09-01": [
+   1,
+   0
+  ],
+  "2026-09-02": [
+   1,
+   0
+  ],
+  "2026-09-03": [
+   3,
+   0
+  ],
+  "2026-09-04": [
+   13,
+   0
+  ],
+  "2026-09-07": [
+   6,
+   0
+  ],
+  "2026-09-09": [
+   4,
+   0
+  ],
+  "2026-09-10": [
+   10,
+   0
+  ],
+  "2026-09-11": [
+   10,
+   0
+  ],
+  "2026-09-14": [
+   7,
+   0
+  ],
+  "2026-09-15": [
+   6,
+   0
+  ],
+  "2026-09-16": [
+   1,
+   0
+  ],
+  "2026-09-17": [
+   5,
+   0
+  ],
+  "2026-09-18": [
+   5,
+   0
+  ],
+  "2026-09-19": [
+   1,
+   1
+  ],
+  "2026-09-21": [
+   4,
+   0
+  ],
+  "2026-09-23": [
+   5,
+   0
+  ],
+  "2026-09-24": [
+   10,
+   0
+  ],
+  "2026-09-25": [
+   1,
+   0
+  ],
+  "2026-09-26": [
+   3,
+   0
+  ],
+  "2026-09-28": [
+   5,
+   0
+  ],
+  "2026-09-29": [
+   4,
+   0
+  ],
+  "2026-09-30": [
+   4,
+   0
+  ],
+  "2026-10-08": [
+   7,
+   0
+  ],
+  "2026-10-09": [
+   3,
+   0
+  ],
+  "2026-10-11": [
+   1,
+   0
+  ],
+  "2026-10-14": [
+   4,
+   0
+  ],
+  "2026-10-15": [
+   7,
+   0
+  ],
+  "2026-10-16": [
+   9,
+   0
+  ],
+  "2026-10-17": [
+   2,
+   0
+  ],
+  "2026-10-19": [
+   9,
+   0
+  ],
+  "2026-10-22": [
+   7,
+   0
+  ],
+  "2026-10-23": [
+   11,
+   0
+  ],
+  "2026-10-24": [
+   4,
+   0
+  ],
+  "2026-10-26": [
+   6,
+   0
+  ],
+  "2026-10-27": [
+   4,
+   0
+  ],
+  "2026-10-28": [
+   2,
+   0
+  ],
+  "2026-10-29": [
+   2,
+   0
+  ],
+  "2026-10-30": [
+   4,
+   0
+  ],
+  "2026-10-31": [
+   1,
+   0
+  ],
+  "2026-11-02": [
+   8,
+   0
+  ],
+  "2026-11-03": [
+   37,
+   0
+  ],
+  "2026-11-05": [
+   5,
+   0
+  ],
+  "2026-11-06": [
+   5,
+   0
+  ],
+  "2026-11-07": [
+   2,
+   0
+  ],
+  "2026-11-08": [
+   1,
+   0
+  ],
+  "2026-11-10": [
+   3,
+   0
+  ],
+  "2026-11-11": [
+   6,
+   0
+  ],
+  "2026-11-12": [
+   10,
+   0
+  ],
+  "2026-11-17": [
+   8,
+   0
+  ],
+  "2026-11-18": [
+   6,
+   0
+  ],
+  "2026-11-19": [
+   7,
+   0
+  ],
+  "2026-11-20": [
+   8,
+   0
+  ],
+  "2026-11-21": [
+   0,
+   1
+  ],
+  "2026-11-23": [
+   4,
+   0
+  ],
+  "2026-11-24": [
+   4,
+   0
+  ],
+  "2026-11-25": [
+   1,
+   0
+  ],
+  "2026-11-26": [
+   7,
+   0
+  ],
+  "2026-11-27": [
+   3,
+   0
+  ],
+  "2026-11-29": [
+   3,
+   0
+  ],
+  "2026-12-01": [
+   3,
+   0
+  ],
+  "2026-12-02": [
+   5,
+   0
+  ],
+  "2026-12-03": [
+   6,
+   0
+  ],
+  "2026-12-04": [
+   5,
+   0
+  ],
+  "2026-12-07": [
+   3,
+   0
+  ]
+ },
+ "hourly": [
+  44,
+  37,
+  31,
+  1,
+  0,
+  0,
+  0,
+  13,
+  12,
+  15,
+  107,
+  97,
+  3,
+  2,
+  70,
+  86,
+  88,
+  83,
+  82,
+  70,
+  82,
+  93,
+  74,
+  86
+ ],
+ "weekday": [
+  201,
+  211,
+  192,
+  237,
+  230,
+  66,
+  39
+ ],
+ "months": [
+  {
+   "month": "2026-01",
+   "events": 114,
+   "commits": 114,
+   "activeDays": 25,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 62
+    },
+    {
+     "name": "pay-service",
+     "events": 48
+    },
+    {
+     "name": "design-tokens",
+     "events": 4
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-01-02",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 新年第一提，升级依赖"
+    },
+    {
+     "date": "2026-01-09",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 新增优惠券领取弹窗"
+    },
+    {
+     "date": "2026-01-19",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 优惠券叠加计算错误"
+    },
+    {
+     "date": "2026-01-30",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 安卓低版本图片不显示"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-02",
+   "events": 72,
+   "commits": 72,
+   "activeDays": 16,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 37
+    },
+    {
+     "name": "pay-service",
+     "events": 29
+    },
+    {
+     "name": "design-tokens",
+     "events": 6
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-02-03",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat(cart): 购物车支持批量删除"
+    },
+    {
+     "date": "2026-02-05",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "fix: 回调验签失败时重试"
+    },
+    {
+     "date": "2026-02-11",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 升级依赖"
+    },
+    {
+     "date": "2026-02-26",
+     "kind": "commit",
+     "project": "design-tokens",
+     "cat": "code",
+     "text": "fix: 应该好了吧？？"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-03",
+   "events": 165,
+   "commits": 163,
+   "activeDays": 29,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 85
+    },
+    {
+     "name": "pay-service",
+     "events": 69
+    },
+    {
+     "name": "design-tokens",
+     "events": 9
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-03-02",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "feat(refund): 支持部分退款"
+    },
+    {
+     "date": "2026-03-05",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 地址选择器回显异常"
+    },
+    {
+     "date": "2026-03-15",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "perf: 回调处理改为异步"
+    },
+    {
+     "date": "2026-03-30",
+     "kind": "commit",
+     "project": "design-tokens",
+     "cat": "code",
+     "text": "feat: 间距 token"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-04",
+   "events": 118,
+   "commits": 118,
+   "activeDays": 22,
+   "projects": [
+    {
+     "name": "pay-service",
+     "events": 65
+    },
+    {
+     "name": "shop-mall",
+     "events": 52
+    },
+    {
+     "name": "design-tokens",
+     "events": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-04-01",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "fix: 并发下单库存超卖"
+    },
+    {
+     "date": "2026-04-07",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 优惠券叠加计算错误"
+    },
+    {
+     "date": "2026-04-15",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "fix: 回调验签失败时重试"
+    },
+    {
+     "date": "2026-04-30",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "docs: 更新 README"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-05",
+   "events": 89,
+   "commits": 87,
+   "activeDays": 23,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 34
+    },
+    {
+     "name": "ai-notes",
+     "events": 33
+    },
+    {
+     "name": "pay-service",
+     "events": 17
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-05-02",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "init: 第一行代码，给自己做个笔记助手"
+    },
+    {
+     "date": "2026-05-12",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 地址簿支持智能识别粘贴"
+    },
+    {
+     "date": "2026-05-18",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "feat: 语音速记转文字"
+    },
+    {
+     "date": "2026-05-31",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "feat: Markdown 笔记导入"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-06",
+   "events": 120,
+   "commits": 120,
+   "activeDays": 23,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 50
+    },
+    {
+     "name": "ai-notes",
+     "events": 40
+    },
+    {
+     "name": "pay-service",
+     "events": 22
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-06-01",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 修复 iOS 下单页白屏"
+    },
+    {
+     "date": "2026-06-08",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "refactor: 支付渠道抽象为接口"
+    },
+    {
+     "date": "2026-06-15",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 价格精度丢失 0.01"
+    },
+    {
+     "date": "2026-06-30",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "style: 暗黑模式适配"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-07",
+   "events": 103,
+   "commits": 103,
+   "activeDays": 21,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 42
+    },
+    {
+     "name": "ai-notes",
+     "events": 39
+    },
+    {
+     "name": "pay-service",
+     "events": 20
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-07-01",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "feat(refund): 支持部分退款"
+    },
+    {
+     "date": "2026-07-06",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 首页接入猜你喜欢推荐流"
+    },
+    {
+     "date": "2026-07-14",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "docs: 支付状态流转图"
+    },
+    {
+     "date": "2026-07-30",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 地址簿支持智能识别粘贴"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-08",
+   "events": 51,
+   "commits": 51,
+   "activeDays": 13,
+   "projects": [
+    {
+     "name": "ai-notes",
+     "events": 23
+    },
+    {
+     "name": "shop-mall",
+     "events": 15
+    },
+    {
+     "name": "pay-service",
+     "events": 10
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-08-01",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "feat: 每日回顾卡片"
+    },
+    {
+     "date": "2026-08-20",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 地址选择器回显异常"
+    },
+    {
+     "date": "2026-08-21",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 首页轮播在小屏上溢出"
+    },
+    {
+     "date": "2026-08-31",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "refactor: 拆分 order 与 payment 模块"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-09",
+   "events": 110,
+   "commits": 109,
+   "activeDays": 22,
+   "projects": [
+    {
+     "name": "ai-notes",
+     "events": 47
+    },
+    {
+     "name": "shop-mall",
+     "events": 35
+    },
+    {
+     "name": "pay-service",
+     "events": 17
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-09-01",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat(search): 搜索联想 + 历史记录"
+    },
+    {
+     "date": "2026-09-07",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "style: 暗黑模式适配"
+    },
+    {
+     "date": "2026-09-11",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "refactor(order): 订单状态机重写"
+    },
+    {
+     "date": "2026-09-30",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "feat: 知识库问答"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-10",
+   "events": 83,
+   "commits": 83,
+   "activeDays": 17,
+   "projects": [
+    {
+     "name": "ai-notes",
+     "events": 35
+    },
+    {
+     "name": "shop-mall",
+     "events": 25
+    },
+    {
+     "name": "pay-service",
+     "events": 20
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-10-08",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "test: 退款流程集成测试"
+    },
+    {
+     "date": "2026-10-15",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "style: 卡片阴影与留白"
+    },
+    {
+     "date": "2026-10-22",
+     "kind": "commit",
+     "project": "design-tokens",
+     "cat": "code",
+     "text": "fix: 色值对比度不足"
+    },
+    {
+     "date": "2026-10-29",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "style: 结算页按钮间距调整"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-11",
+   "events": 129,
+   "commits": 128,
+   "activeDays": 20,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 91
+    },
+    {
+     "name": "ai-notes",
+     "events": 22
+    },
+    {
+     "name": "pay-service",
+     "events": 15
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-11-02",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 首页接入猜你喜欢推荐流"
+    },
+    {
+     "date": "2026-11-03",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 库存提示延迟"
+    },
+    {
+     "date": "2026-11-10",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat(order): 订单详情页展示物流轨迹"
+    },
+    {
+     "date": "2026-11-29",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "docs: 写下设计思路"
+    }
+   ],
+   "future": false
+  },
+  {
+   "month": "2026-12",
+   "events": 22,
+   "commits": 22,
+   "activeDays": 5,
+   "projects": [
+    {
+     "name": "shop-mall",
+     "events": 13
+    },
+    {
+     "name": "ai-notes",
+     "events": 5
+    },
+    {
+     "name": "pay-service",
+     "events": 4
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "fix: 中文分词导致检索不准"
+    },
+    {
+     "date": "2026-12-02",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "fix: 并发下单库存超卖"
+    },
+    {
+     "date": "2026-12-03",
+     "kind": "commit",
+     "project": "pay-service",
+     "cat": "code",
+     "text": "refactor: 拆分 order 与 payment 模块"
+    },
+    {
+     "date": "2026-12-07",
+     "kind": "commit",
+     "project": "ai-notes",
+     "cat": "code",
+     "text": "docs: 更新 README，写下年终小结"
+    }
+   ],
+   "future": false
+  }
+ ],
+ "weeks": {
+  "2025-12-29": {
+   "project": "pay-service",
+   "text": "chore: Dockerfile 多阶段构建",
+   "kind": "commit"
+  },
+  "2026-01-05": {
+   "project": "shop-mall",
+   "text": "style: 暗黑模式适配",
+   "kind": "commit"
+  },
+  "2026-01-12": {
+   "project": "pay-service",
+   "text": "perf: 回调处理改为异步",
+   "kind": "commit"
+  },
+  "2026-01-19": {
+   "project": "pay-service",
+   "text": "fix: 订单超时关闭任务漏单",
+   "kind": "commit"
+  },
+  "2026-01-26": {
+   "project": "shop-mall",
+   "text": "feat: 分享海报生成",
+   "kind": "commit"
+  },
+  "2026-02-02": {
+   "project": "shop-mall",
+   "text": "feat: 地址簿支持智能识别粘贴",
+   "kind": "commit"
+  },
+  "2026-02-09": {
+   "project": "shop-mall",
+   "text": "chore: 升级依赖",
+   "kind": "commit"
+  },
+  "2026-02-16": {
+   "project": "pay-service",
+   "text": "fix: 春节物流停运提示文案",
+   "kind": "commit"
+  },
+  "2026-02-23": {
+   "project": "shop-mall",
+   "text": "feat: 首页接入猜你喜欢推荐流",
+   "kind": "commit"
+  },
+  "2026-03-02": {
+   "project": "shop-mall",
+   "text": "fix: 支付成功后订单状态未刷新",
+   "kind": "commit"
+  },
+  "2026-03-09": {
+   "project": "shop-mall",
+   "text": "test: mock 支付渠道",
+   "kind": "commit"
+  },
+  "2026-03-16": {
+   "project": "shop-mall",
+   "text": "perf: 回调处理改为异步",
+   "kind": "commit"
+  },
+  "2026-03-23": {
+   "project": "shop-mall",
+   "text": "fix: 修复 iOS 下单页白屏",
+   "kind": "commit"
+  },
+  "2026-03-30": {
+   "project": "pay-service",
+   "text": "refactor: 拆分 order 与 payment 模块",
+   "kind": "commit"
+  },
+  "2026-04-06": {
+   "project": "pay-service",
+   "text": "fix: 加日志排查回调顺序",
+   "kind": "commit"
+  },
+  "2026-04-13": {
+   "project": "pay-service",
+   "text": "style: 结算页按钮间距调整",
+   "kind": "commit"
+  },
+  "2026-04-20": {
+   "project": "pay-service",
+   "text": "feat: 接入微信支付分",
+   "kind": "commit"
+  },
+  "2026-04-27": {
+   "project": "shop-mall",
+   "text": "fix(cart): 数量为 0 时仍可结算",
+   "kind": "commit"
+  },
+  "2026-05-04": {
+   "project": "shop-mall",
+   "text": "feat: 支付渠道动态路由",
+   "kind": "commit"
+  },
+  "2026-05-11": {
+   "project": "shop-mall",
+   "text": "feat: 商品详情页支持视频播放",
+   "kind": "commit"
+  },
+  "2026-05-18": {
+   "project": "ai-notes",
+   "text": "fix: 中文分词导致检索不准",
+   "kind": "commit"
+  },
+  "2026-05-25": {
+   "project": "ai-notes",
+   "text": "test: 检索召回率用例",
+   "kind": "commit"
+  },
+  "2026-06-01": {
+   "project": "ai-notes",
+   "text": "feat: 商品收藏与降价提醒",
+   "kind": "commit"
+  },
+  "2026-06-08": {
+   "project": "shop-mall",
+   "text": "perf: 首页接口合并",
+   "kind": "commit"
+  },
+  "2026-06-15": {
+   "project": "shop-mall",
+   "text": "feat: 商品详情页支持视频播放",
+   "kind": "commit"
+  },
+  "2026-06-22": {
+   "project": "pay-service",
+   "text": "test: 退款流程集成测试",
+   "kind": "commit"
+  },
+  "2026-06-29": {
+   "project": "ai-notes",
+   "text": "docs: 写下设计思路",
+   "kind": "commit"
+  },
+  "2026-07-06": {
+   "project": "shop-mall",
+   "text": "refactor: 检索管线拆成 retriever / ranker",
+   "kind": "commit"
+  },
+  "2026-07-13": {
+   "project": "pay-service",
+   "text": "fix: 回调验签失败时重试",
+   "kind": "commit"
+  },
+  "2026-07-20": {
+   "project": "ai-notes",
+   "text": "fix: 安卓低版本图片不显示",
+   "kind": "commit"
+  },
+  "2026-07-27": {
+   "project": "ai-notes",
+   "text": "perf: 向量索引改用 HNSW",
+   "kind": "commit"
+  },
+  "2026-08-17": {
+   "project": "shop-mall",
+   "text": "perf: 商品列表虚拟滚动，首屏提速 40%",
+   "kind": "commit"
+  },
+  "2026-08-24": {
+   "project": "ai-notes",
+   "text": "feat: 动效曲线 token",
+   "kind": "commit"
+  },
+  "2026-08-31": {
+   "project": "ai-notes",
+   "text": "test: 价格计算单测",
+   "kind": "commit"
+  },
+  "2026-09-07": {
+   "project": "shop-mall",
+   "text": "fix: 中文分词导致检索不准",
+   "kind": "commit"
+  },
+  "2026-09-14": {
+   "project": "ai-notes",
+   "text": "fix: 优惠券叠加计算错误",
+   "kind": "commit"
+  },
+  "2026-09-21": {
+   "project": "ai-notes",
+   "text": "fix: 首页轮播在小屏上溢出",
+   "kind": "commit"
+  },
+  "2026-09-28": {
+   "project": "ai-notes",
+   "text": "test: 退款流程集成测试",
+   "kind": "commit"
+  },
+  "2026-10-05": {
+   "project": "ai-notes",
+   "text": "test: 色值快照",
+   "kind": "commit"
+  },
+  "2026-10-12": {
+   "project": "pay-service",
+   "text": "feat(refund): 支持部分退款",
+   "kind": "commit"
+  },
+  "2026-10-19": {
+   "project": "ai-notes",
+   "text": "fix: 修复对账差异 0.01 元",
+   "kind": "commit"
+  },
+  "2026-10-26": {
+   "project": "ai-notes",
+   "text": "feat: 笔记双链",
+   "kind": "commit"
+  },
+  "2026-11-02": {
+   "project": "shop-mall",
+   "text": "fix: 地址回显",
+   "kind": "commit"
+  },
+  "2026-11-09": {
+   "project": "shop-mall",
+   "text": "chore: 升级 Go 1.24",
+   "kind": "commit"
+  },
+  "2026-11-16": {
+   "project": "shop-mall",
+   "text": "feat(web): 暗色主题",
+   "kind": "commit"
+  },
+  "2026-11-23": {
+   "project": "shop-mall",
+   "text": "fix: 安卓低版本图片不显示",
+   "kind": "commit"
+  },
+  "2026-11-30": {
+   "project": "shop-mall",
+   "text": "perf: 商品列表虚拟滚动，首屏提速 40%",
+   "kind": "commit"
+  },
+  "2026-12-07": {
+   "project": "ai-notes",
+   "text": "fix: 回顾卡片日期错位",
+   "kind": "commit"
+  }
+ },
+ "mix": [
+  {
+   "key": "code",
+   "label": "代码",
+   "count": 1175,
+   "color": "#4FC3F7"
+  },
+  {
+   "key": "note",
+   "label": "笔记",
+   "count": 1,
+   "color": "#8E8E93"
+  }
+ ],
+ "categories": [
+  {
+   "key": "feat",
+   "label": "新功能",
+   "count": 374
+  },
+  {
+   "key": "fix",
+   "label": "修复",
+   "count": 374
+  },
+  {
+   "key": "chore",
+   "label": "工程",
+   "count": 96
+  },
+  {
+   "key": "refactor",
+   "label": "重构",
+   "count": 83
+  },
+  {
+   "key": "style",
+   "label": "样式",
+   "count": 76
+  },
+  {
+   "key": "perf",
+   "label": "优化",
+   "count": 58
+  },
+  {
+   "key": "docs",
+   "label": "文档",
+   "count": 51
+  },
+  {
+   "key": "test",
+   "label": "测试",
+   "count": 42
+  },
+  {
+   "key": "other",
+   "label": "其他",
+   "count": 10
+  },
+  {
+   "key": "wip",
+   "label": "进行中",
+   "count": 5
+  },
+  {
+   "key": "init",
+   "label": "起步",
+   "count": 1
+  }
+ ],
+ "languages": [
+  {
+   "name": "TypeScript",
+   "color": "#3178C6",
+   "lines": 15093,
+   "share": 0.3303
+  },
+  {
+   "name": "Go",
+   "color": "#00ADD8",
+   "lines": 12408,
+   "share": 0.2716
+  },
+  {
+   "name": "Vue",
+   "color": "#41B883",
+   "lines": 7830,
+   "share": 0.1714
+  },
+  {
+   "name": "Python",
+   "color": "#3572A5",
+   "lines": 5598,
+   "share": 0.1225
+  },
+  {
+   "name": "小程序",
+   "color": "#07C160",
+   "lines": 2395,
+   "share": 0.0524
+  },
+  {
+   "name": "SCSS",
+   "color": "#C6538C",
+   "lines": 1938,
+   "share": 0.0424
+  },
+  {
+   "name": "JavaScript",
+   "color": "#F1E05A",
+   "lines": 280,
+   "share": 0.0061
+  },
+  {
+   "name": "GLSL",
+   "color": "#5686A5",
+   "lines": 80,
+   "share": 0.0018
+  }
+ ],
+ "moments": {
+  "first": {
+   "kind": "commit",
+   "date": "2026-01-02",
+   "time": "09:47",
+   "weekday": 4,
+   "hour": 9,
+   "project": "shop-mall",
+   "cat": "code",
+   "message": "chore: 新年第一提，升级依赖",
+   "hash": "2876e96",
+   "add": 5,
+   "del": 5
+  },
+  "last": {
+   "kind": "commit",
+   "date": "2026-12-07",
+   "time": "18:20",
+   "weekday": 0,
+   "hour": 18,
+   "project": "ai-notes",
+   "cat": "code",
+   "message": "docs: 更新 README，写下年终小结",
+   "hash": "b40a48a",
+   "add": 19,
+   "del": 2
+  },
+  "latestNight": {
+   "kind": "commit",
+   "date": "2026-04-17",
+   "time": "03:42",
+   "weekday": 4,
+   "hour": 3,
+   "project": "pay-service",
+   "cat": "code",
+   "message": "fix: 修复并发下订单重复扣款",
+   "hash": "3255d15",
+   "add": 31,
+   "del": 31
+  },
+  "earliestMorning": {
+   "kind": "commit",
+   "date": "2026-04-06",
+   "time": "07:04",
+   "weekday": 0,
+   "hour": 7,
+   "project": "pay-service",
+   "cat": "code",
+   "message": "perf: 订单查询加索引，P99 降到 40ms",
+   "hash": "bfa4df6",
+   "add": 14,
+   "del": 14
+  },
+  "busiestDay": {
+   "date": "2026-11-03",
+   "weekday": 1,
+   "count": 37,
+   "commits": 37,
+   "first": "09:12",
+   "last": "23:58",
+   "projects": [
+    "shop-mall"
+   ],
+   "items": [
+    {
+     "time": "09:12",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 上线前最后一次依赖检查"
+    },
+    {
+     "time": "09:34",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 秒杀按钮防抖"
+    },
+    {
+     "time": "09:59",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 大促倒计时偏差 1 秒"
+    },
+    {
+     "time": "10:25",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 双十一主会场"
+    },
+    {
+     "time": "10:47",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 主会场楼层顺序"
+    },
+    {
+     "time": "11:21",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "style: 会场配色调整"
+    },
+    {
+     "time": "11:43",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 优惠券门槛文案"
+    },
+    {
+     "time": "12:05",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "perf: 会场首屏图片预加载"
+    },
+    {
+     "time": "12:32",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 购物车满减提示"
+    },
+    {
+     "time": "12:54",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 预发验证"
+    },
+    {
+     "time": "13:21",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 价格展示四舍五入"
+    },
+    {
+     "time": "13:45",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "feat: 跨店满减"
+    },
+    {
+     "time": "14:04",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: iOS 返回白屏"
+    },
+    {
+     "time": "14:29",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 灰度 10%"
+    },
+    {
+     "time": "15:02",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 灰度用户埋点缺失"
+    },
+    {
+     "time": "15:15",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 灰度 50%"
+    },
+    {
+     "time": "15:42",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 订单列表分页重复"
+    },
+    {
+     "time": "16:06",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 物流信息为空时兜底"
+    },
+    {
+     "time": "16:29",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 全量发布 v3.2.0"
+    },
+    {
+     "time": "17:03",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 安卓分享海报模糊"
+    },
+    {
+     "time": "17:24",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 地址回显"
+    },
+    {
+     "time": "17:43",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 库存提示延迟"
+    },
+    {
+     "time": "18:17",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "perf: 降级推荐接口"
+    },
+    {
+     "time": "18:33",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 支付回跳丢参数"
+    },
+    {
+     "time": "19:08",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 监控告警阈值"
+    },
+    {
+     "time": "19:30",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 秒杀库存显示负数"
+    },
+    {
+     "time": "19:47",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 再修一次秒杀库存"
+    },
+    {
+     "time": "20:19",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 秒杀库存这次真的好了"
+    },
+    {
+     "time": "20:42",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 回归测试通过"
+    },
+    {
+     "time": "21:02",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 夜间模式按钮看不清"
+    },
+    {
+     "time": "21:29",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 优惠券弹窗重复弹出"
+    },
+    {
+     "time": "21:59",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 补充日志"
+    },
+    {
+     "time": "22:17",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 订单导出时区"
+    },
+    {
+     "time": "22:50",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "docs: 上线记录"
+    },
+    {
+     "time": "23:12",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "fix: 首页推荐兜底数据"
+    },
+    {
+     "time": "23:27",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 值班交接"
+    },
+    {
+     "time": "23:58",
+     "kind": "commit",
+     "project": "shop-mall",
+     "cat": "code",
+     "text": "chore: 收工，晚安"
+    }
+   ]
+  },
+  "bugBattle": {
+   "project": "pay-service",
+   "date": "2026-04-09",
+   "weekday": 3,
+   "start": "14:13",
+   "end": "23:48",
+   "endDate": "2026-04-09",
+   "minutes": 575,
+   "count": 9,
+   "fixes": 9,
+   "files": [
+    "internal/order/service.go",
+    "internal/notify/retry.go"
+   ],
+   "commits": [
+    {
+     "time": "14:13",
+     "message": "fix: 订单状态偶现不同步",
+     "cat": "fix"
+    },
+    {
+     "time": "15:02",
+     "message": "fix: 加日志排查回调顺序",
+     "cat": "fix"
+    },
+    {
+     "time": "15:47",
+     "message": "fix: 回调幂等校验",
+     "cat": "fix"
+    },
+    {
+     "time": "16:30",
+     "message": "fix: 再试一次",
+     "cat": "fix"
+    },
+    {
+     "time": "17:55",
+     "message": "fix: 加分布式锁",
+     "cat": "fix"
+    },
+    {
+     "time": "19:20",
+     "message": "fix: 锁超时时间调整",
+     "cat": "fix"
+    },
+    {
+     "time": "20:41",
+     "message": "fix: 还是不行，回滚锁方案",
+     "cat": "fix"
+    },
+    {
+     "time": "22:16",
+     "message": "fix: 改用乐观锁 + 版本号",
+     "cat": "fix"
+    },
+    {
+     "time": "23:48",
+     "message": "fix: 终于好了！！！",
+     "cat": "fix"
+    }
+   ]
+  },
+  "teamNight": {
+   "project": "shop-mall",
+   "date": "2026-06-12",
+   "weekday": 4,
+   "start": "22:15",
+   "end": "01:30",
+   "endNextDay": true,
+   "total": 7,
+   "people": [
+    {
+     "name": "你",
+     "me": true,
+     "commits": 3,
+     "ai": false
+    },
+    {
+     "name": "小雨",
+     "me": false,
+     "commits": 2,
+     "ai": false
+    },
+    {
+     "name": "老王",
+     "me": false,
+     "commits": 2,
+     "ai": false
+    }
+   ],
+   "messages": [
+    {
+     "time": "22:15",
+     "who": "你",
+     "message": "feat: 618 会场楼层配置"
+    },
+    {
+     "time": "22:40",
+     "who": "老王",
+     "message": "fix: 倒计时组件在 iOS 上跳秒"
+    },
+    {
+     "time": "23:05",
+     "who": "小雨",
+     "message": "style: 会场头图适配刘海屏"
+    },
+    {
+     "time": "23:50",
+     "who": "你",
+     "message": "fix: 优惠券叠加计算错误"
+    },
+    {
+     "time": "00:20",
+     "who": "老王",
+     "message": "chore: 预发环境验证通过"
+    },
+    {
+     "time": "00:48",
+     "who": "小雨",
+     "message": "fix: 楼层图片懒加载闪烁"
+    },
+    {
+     "time": "01:30",
+     "who": "你",
+     "message": "chore: 618 发布，大家辛苦了"
+    }
+   ]
+  },
+  "streak": {
+   "days": 27,
+   "start": "2026-03-02",
+   "end": "2026-03-28",
+   "projects": [
+    "shop-mall",
+    "pay-service"
+   ]
+  },
+  "break": {
+   "days": 16,
+   "start": "2026-08-03",
+   "end": "2026-08-18"
+  },
+  "comeback": {
+   "kind": "commit",
+   "date": "2026-08-19",
+   "time": "08:44",
+   "weekday": 2,
+   "hour": 8,
+   "project": "shop-mall",
+   "cat": "code",
+   "message": "feat: 新增优惠券领取弹窗",
+   "hash": "eb9265a",
+   "add": 60,
+   "del": 56
+  },
+  "milestones": {
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-01-28",
+     "time": "15:07",
+     "weekday": 2,
+     "hour": 15,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "feat: 分享海报生成",
+     "hash": "e7cafba",
+     "add": 54,
+     "del": 54,
+     "n": 100,
+     "unit": "commit"
+    },
+    {
+     "kind": "commit",
+     "date": "2026-05-15",
+     "time": "21:55",
+     "weekday": 4,
+     "hour": 21,
+     "project": "pay-service",
+     "cat": "code",
+     "message": "fix: 订单超时关闭任务漏单",
+     "hash": "202c9a0",
+     "add": 18,
+     "del": 18,
+     "n": 500,
+     "unit": "commit"
+    },
+    {
+     "kind": "commit",
+     "date": "2026-10-24",
+     "time": "11:56",
+     "weekday": 5,
+     "hour": 11,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "chore: 配置 GitHub Actions",
+     "hash": "d603518",
+     "add": 6,
+     "del": 6,
+     "n": 1000,
+     "unit": "commit"
+    }
+   ]
+  },
+  "yearAgo": {
+   "kind": "commit",
+   "date": "2025-12-09",
+   "time": "14:38",
+   "weekday": 1,
+   "hour": 14,
+   "project": "design-tokens",
+   "cat": "code",
+   "message": "refactor: 色板按语义重新命名"
+  }
+ },
+ "nightTop": [
+  {
+   "kind": "commit",
+   "date": "2026-04-17",
+   "time": "03:42",
+   "weekday": 4,
+   "hour": 3,
+   "project": "pay-service",
+   "cat": "code",
+   "message": "fix: 修复并发下订单重复扣款",
+   "hash": "3255d15",
+   "add": 31,
+   "del": 31
+  },
+  {
+   "kind": "commit",
+   "date": "2026-03-04",
+   "time": "02:56",
+   "weekday": 2,
+   "hour": 2,
+   "project": "shop-mall",
+   "cat": "code",
+   "message": "feat: 新增优惠券领取弹窗",
+   "hash": "cf3e5fb",
+   "add": 68,
+   "del": 68
+  },
+  {
+   "kind": "commit",
+   "date": "2026-03-21",
+   "time": "02:56",
+   "weekday": 5,
+   "hour": 2,
+   "project": "shop-mall",
+   "cat": "code",
+   "message": "chore: 配置预发环境",
+   "hash": "ae6784a",
+   "add": 3,
+   "del": 3
+  },
+  {
+   "kind": "commit",
+   "date": "2026-05-13",
+   "time": "02:54",
+   "weekday": 2,
+   "hour": 2,
+   "project": "shop-mall",
+   "cat": "code",
+   "message": "feat: 商品详情页支持视频播放",
+   "hash": "849f0ca",
+   "add": 89,
+   "del": 81
+  },
+  {
+   "kind": "commit",
+   "date": "2026-11-19",
+   "time": "02:54",
+   "weekday": 3,
+   "hour": 2,
+   "project": "ai-notes",
+   "cat": "code",
+   "message": "feat(web): 暗色主题",
+   "hash": "0c9a90d",
+   "add": 22,
+   "del": 15
+  },
+  {
+   "kind": "commit",
+   "date": "2026-12-04",
+   "time": "02:53",
+   "weekday": 4,
+   "hour": 2,
+   "project": "pay-service",
+   "cat": "code",
+   "message": "fix: 并发下单库存超卖",
+   "hash": "d7c6630",
+   "add": 3,
+   "del": 6
+  }
+ ],
+ "holidays": [
+  {
+   "name": "除夕",
+   "date": "2026-02-16",
+   "weekday": 0,
+   "count": 1,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-02-16",
+     "time": "21:13",
+     "weekday": 0,
+     "hour": 21,
+     "project": "pay-service",
+     "cat": "code",
+     "message": "hotfix: 红包活动倒计时时区不对",
+     "hash": "260b387",
+     "add": 18,
+     "del": 22
+    }
+   ]
+  },
+  {
+   "name": "中秋节",
+   "date": "2026-09-25",
+   "weekday": 4,
+   "count": 1,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-09-25",
+     "time": "22:30",
+     "weekday": 4,
+     "hour": 22,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "feat: 中秋快乐，给笔记加了个月亮主题",
+     "hash": "df30a23",
+     "add": 34,
+     "del": 34
+    }
+   ]
+  },
+  {
+   "name": "元宵节",
+   "date": "2026-03-03",
+   "weekday": 1,
+   "count": 6,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-03-03",
+     "time": "11:27",
+     "weekday": 1,
+     "hour": 11,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "feat(order): 订单详情页展示物流轨迹",
+     "hash": "37d478f",
+     "add": 57,
+     "del": 57
+    },
+    {
+     "kind": "commit",
+     "date": "2026-03-03",
+     "time": "16:34",
+     "weekday": 1,
+     "hour": 16,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "fix: 首页轮播在小屏上溢出",
+     "hash": "7011205",
+     "add": 18,
+     "del": 18
+    },
+    {
+     "kind": "commit",
+     "date": "2026-03-03",
+     "time": "16:52",
+     "weekday": 1,
+     "hour": 16,
+     "project": "pay-service",
+     "cat": "code",
+     "message": "feat: 接入微信支付分",
+     "hash": "5ce1641",
+     "add": 48,
+     "del": 48
+    }
+   ]
+  },
+  {
+   "name": "程序员节",
+   "date": "2026-10-24",
+   "weekday": 5,
+   "count": 4,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-10-24",
+     "time": "10:24",
+     "weekday": 5,
+     "hour": 10,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "feat: 1024 快乐，给自己埋个彩蛋",
+     "hash": "f4d9502",
+     "add": 78,
+     "del": 78
+    },
+    {
+     "kind": "commit",
+     "date": "2026-10-24",
+     "time": "10:30",
+     "weekday": 5,
+     "hour": 10,
+     "project": "pay-service",
+     "cat": "code",
+     "message": "perf: 订单查询加索引，P99 降到 40ms",
+     "hash": "5f87ae8",
+     "add": 39,
+     "del": 39
+    },
+    {
+     "kind": "commit",
+     "date": "2026-10-24",
+     "time": "11:56",
+     "weekday": 5,
+     "hour": 11,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "chore: 配置 GitHub Actions",
+     "hash": "d603518",
+     "add": 6,
+     "del": 6
+    }
+   ]
+  },
+  {
+   "name": "端午节",
+   "date": "2026-06-19",
+   "weekday": 4,
+   "count": 8,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-06-19",
+     "time": "15:34",
+     "weekday": 4,
+     "hour": 15,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "fix: 首页轮播在小屏上溢出",
+     "hash": "deed54d",
+     "add": 11,
+     "del": 12
+    },
+    {
+     "kind": "commit",
+     "date": "2026-06-19",
+     "time": "16:24",
+     "weekday": 4,
+     "hour": 16,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "update readme",
+     "hash": "7f6a92b",
+     "add": 4,
+     "del": 4
+    },
+    {
+     "kind": "commit",
+     "date": "2026-06-19",
+     "time": "16:40",
+     "weekday": 4,
+     "hour": 16,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "docs: 写下设计思路",
+     "hash": "338c805",
+     "add": 23,
+     "del": 2
+    }
+   ]
+  },
+  {
+   "name": "七夕",
+   "date": "2026-08-19",
+   "weekday": 2,
+   "count": 7,
+   "items": [
+    {
+     "kind": "commit",
+     "date": "2026-08-19",
+     "time": "08:44",
+     "weekday": 2,
+     "hour": 8,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "feat: 新增优惠券领取弹窗",
+     "hash": "eb9265a",
+     "add": 60,
+     "del": 56
+    },
+    {
+     "kind": "commit",
+     "date": "2026-08-19",
+     "time": "16:43",
+     "weekday": 2,
+     "hour": 16,
+     "project": "ai-notes",
+     "cat": "code",
+     "message": "fix: embedding 批量请求超时重试",
+     "hash": "e2e78fe",
+     "add": 32,
+     "del": 25
+    },
+    {
+     "kind": "commit",
+     "date": "2026-08-19",
+     "time": "20:11",
+     "weekday": 2,
+     "hour": 20,
+     "project": "shop-mall",
+     "cat": "code",
+     "message": "feat: 会员积分签到",
+     "hash": "218b73b",
+     "add": 110,
+     "del": 110
+    }
+   ]
+  }
+ ],
+ "topFiles": [
+  {
+   "project": "pay-service",
+   "path": "internal/order/service.go",
+   "commits": 178
+  },
+  {
+   "project": "shop-mall",
+   "path": "src/pages/order/detail.vue",
+   "commits": 174
+  },
+  {
+   "project": "shop-mall",
+   "path": "src/utils/price.ts",
+   "commits": 126
+  },
+  {
+   "project": "shop-mall",
+   "path": "src/store/cart.ts",
+   "commits": 88
+  },
+  {
+   "project": "pay-service",
+   "path": "internal/pay/wechat.go",
+   "commits": 73
+  },
+  {
+   "project": "ai-notes",
+   "path": "web/src/App.tsx",
+   "commits": 71
+  },
+  {
+   "project": "ai-notes",
+   "path": "app/retriever.py",
+   "commits": 66
+  },
+  {
+   "project": "pay-service",
+   "path": "internal/notify/retry.go",
+   "commits": 50
+  }
+ ],
+ "keywords": [
+  [
+   "订单",
+   86
+  ],
+  [
+   "支付",
+   77
+  ],
+  [
+   "检索",
+   63
+  ],
+  [
+   "商品",
+   55
+  ],
+  [
+   "状态",
+   49
+  ],
+  [
+   "首页",
+   47
+  ],
+  [
+   "重试",
+   46
+  ],
+  [
+   "退款",
+   45
+  ],
+  [
+   "卡片",
+   42
+  ],
+  [
+   "渠道",
+   41
+  ],
+  [
+   "价格",
+   39
+  ],
+  [
+   "回调",
+   38
+  ],
+  [
+   "超时",
+   36
+  ],
+  [
+   "详情",
+   34
+  ],
+  [
+   "接口",
+   34
+  ],
+  [
+   "对账",
+   34
+  ],
+  [
+   "优惠券",
+   32
+  ],
+  [
+   "摘要",
+   31
+  ],
+  [
+   "库存",
+   28
+  ],
+  [
+   "列表",
+   27
+  ],
+  [
+   "图片",
+   27
+  ],
+  [
+   "请求",
+   27
+  ],
+  [
+   "并发",
+   25
+  ],
+  [
+   "购物车",
+   24
+  ],
+  [
+   "路由",
+   23
+  ],
+  [
+   "构建",
+   21
+  ],
+  [
+   "生成",
+   21
+  ],
+  [
+   "支付宝",
+   20
+  ],
+  [
+   "物流",
+   20
+  ],
+  [
+   "识别",
+   19
+  ],
+  [
+   "安卓",
+   19
+  ],
+  [
+   "retriever",
+   19
+  ],
+  [
+   "ranker",
+   19
+  ],
+  [
+   "GitHub",
+   19
+  ],
+  [
+   "Actions",
+   19
+  ],
+  [
+   "README",
+   18
+  ],
+  [
+   "gofmt",
+   18
+  ],
+  [
+   "依赖",
+   17
+  ],
+  [
+   "order",
+   17
+  ],
+  [
+   "payment",
+   17
+  ]
+ ],
+ "emotional": [
+  {
+   "date": "2026-04-09",
+   "time": "23:48",
+   "project": "pay-service",
+   "message": "fix: 终于好了！！！"
+  },
+  {
+   "date": "2026-01-21",
+   "time": "11:33",
+   "project": "shop-mall",
+   "message": "fix: 应该好了吧？？"
+  },
+  {
+   "date": "2026-02-26",
+   "time": "18:16",
+   "project": "design-tokens",
+   "message": "fix: 应该好了吧？？"
+  },
+  {
+   "date": "2026-03-08",
+   "time": "23:54",
+   "project": "pay-service",
+   "message": "又是时区问题，服了"
+  },
+  {
+   "date": "2026-07-02",
+   "time": "17:21",
+   "project": "shop-mall",
+   "message": "又是时区问题，服了"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "21:12",
+   "project": "shop-mall",
+   "message": "又是时区问题，服了"
+  },
+  {
+   "date": "2026-01-02",
+   "time": "09:47",
+   "project": "shop-mall",
+   "message": "chore: 新年第一提，升级依赖"
+  },
+  {
+   "date": "2026-01-20",
+   "time": "14:42",
+   "project": "shop-mall",
+   "message": "fix: 这次一定修好了"
+  },
+  {
+   "date": "2026-03-16",
+   "time": "22:14",
+   "project": "shop-mall",
+   "message": "fix: 这次一定修好了"
+  },
+  {
+   "date": "2026-03-25",
+   "time": "17:42",
+   "project": "pay-service",
+   "message": "求求你别再报错了"
+  },
+  {
+   "date": "2026-04-09",
+   "time": "20:41",
+   "project": "pay-service",
+   "message": "fix: 还是不行，回滚锁方案"
+  },
+  {
+   "date": "2026-04-22",
+   "time": "21:46",
+   "project": "pay-service",
+   "message": "求求你别再报错了"
+  },
+  {
+   "date": "2026-04-28",
+   "time": "11:46",
+   "project": "shop-mall",
+   "message": "求求你别再报错了"
+  },
+  {
+   "date": "2026-05-12",
+   "time": "15:12",
+   "project": "pay-service",
+   "message": "求求你别再报错了"
+  },
+  {
+   "date": "2026-06-13",
+   "time": "01:30",
+   "project": "shop-mall",
+   "message": "chore: 618 发布，大家辛苦了"
+  },
+  {
+   "date": "2026-06-15",
+   "time": "22:14",
+   "project": "shop-mall",
+   "message": "求求你别再报错了"
+  }
+ ],
+ "lazy": [
+  [
+   "update readme",
+   7
+  ],
+  [
+   "update",
+   6
+  ],
+  [
+   "wip",
+   5
+  ],
+  [
+   "fix",
+   4
+  ]
+ ],
+ "teammates": [
+  {
+   "name": "老王",
+   "kind": "human",
+   "commits": 298,
+   "pair": 0,
+   "docs": 0,
+   "sharedDays": 101,
+   "projects": [
+    "shop-mall"
+   ]
+  },
+  {
+   "name": "小雨",
+   "kind": "human",
+   "commits": 237,
+   "pair": 0,
+   "docs": 0,
+   "sharedDays": 93,
+   "projects": [
+    "shop-mall"
+   ]
+  },
+  {
+   "name": "Chen Jie",
+   "kind": "human",
+   "commits": 310,
+   "pair": 0,
+   "docs": 0,
+   "sharedDays": 80,
+   "projects": [
+    "pay-service"
+   ]
+  },
+  {
+   "name": "Mia",
+   "kind": "human",
+   "commits": 37,
+   "pair": 0,
+   "docs": 0,
+   "sharedDays": 2,
+   "projects": [
+    "design-tokens"
+   ]
+  }
+ ],
+ "aiPartners": [
+  {
+   "name": "Claude",
+   "kind": "ai",
+   "commits": 0,
+   "pair": 44,
+   "docs": 0,
+   "sharedDays": 36,
+   "projects": [
+    "ai-notes"
+   ]
+  }
+ ],
+ "docs": {
+  "touched": 0,
+  "created": 0,
+  "types": [
+   {
+    "key": "note",
+    "label": "笔记",
+    "count": 1,
+    "color": "#8E8E93"
+   }
+  ],
+  "words": 20,
+  "pages": 0,
+  "slides": 0,
+  "sheets": 0,
+  "pdfs": 0,
+  "pdfPages": 0,
+  "editMinutes": 0,
+  "finals": 0,
+  "families": [],
+  "mostRevised": null,
+  "longestEdit": null
+ },
+ "traits": [
+  "night",
+  "weekend",
+  "many",
+  "new",
+  "bug",
+  "team",
+  "rest",
+  "streak",
+  "growth"
+ ],
+ "projects": [
+  {
+   "id": "shop-mall",
+   "name": "shop-mall",
+   "source": "git",
+   "description": "云栖商城 · 电商小程序与 H5",
+   "readmeTitle": "云栖商城",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178C6",
+     "share": 0.474
+    },
+    {
+     "name": "Vue",
+     "color": "#41B883",
+     "share": 0.365
+    },
+    {
+     "name": "小程序",
+     "color": "#07C160",
+     "share": 0.112
+    },
+    {
+     "name": "SCSS",
+     "color": "#C6538C",
+     "share": 0.049
+    }
+   ],
+   "loc": 4144,
+   "created": "2024-03-15",
+   "myFirst": "2024-03-15",
+   "myLast": "2026-12-04",
+   "contributors": 3,
+   "remote": "",
+   "isNew": false,
+   "events": 541,
+   "commits": 541,
+   "linesAdded": 21765,
+   "linesDeleted": 21745,
+   "activeDays": 191,
+   "monthly": [
+    62,
+    37,
+    85,
+    52,
+    34,
+    50,
+    42,
+    15,
+    35,
+    25,
+    91,
+    13
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 3,
+   "commitsAll": 930,
+   "recentFiles": []
+  },
+  {
+   "id": "pay-service",
+   "name": "pay-service",
+   "source": "git",
+   "description": "统一支付服务：微信 / 支付宝渠道接入、回调通知、退款与对账。",
+   "readmeTitle": "pay-service",
+   "languages": [
+    {
+     "name": "Go",
+     "color": "#00ADD8",
+     "share": 1.0
+    }
+   ],
+   "loc": 2298,
+   "created": "2025-01-10",
+   "myFirst": "2025-01-10",
+   "myLast": "2026-12-04",
+   "contributors": 2,
+   "remote": "",
+   "isNew": false,
+   "events": 336,
+   "commits": 336,
+   "linesAdded": 12578,
+   "linesDeleted": 12849,
+   "activeDays": 160,
+   "monthly": [
+    48,
+    29,
+    69,
+    65,
+    17,
+    22,
+    20,
+    10,
+    17,
+    20,
+    15,
+    4
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 6,
+   "commitsAll": 599,
+   "recentFiles": []
+  },
+  {
+   "id": "ai-notes",
+   "name": "ai-notes",
+   "source": "git",
+   "description": "一个会帮你回顾笔记的 AI 小助手",
+   "readmeTitle": "ai-notes",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "share": 0.575
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178C6",
+     "share": 0.334
+    },
+    {
+     "name": "SCSS",
+     "color": "#C6538C",
+     "share": 0.091
+    }
+   ],
+   "loc": 2281,
+   "created": "2026-05-02",
+   "myFirst": "2026-05-02",
+   "myLast": "2026-12-07",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 244,
+   "commits": 244,
+   "linesAdded": 9994,
+   "linesDeleted": 7713,
+   "activeDays": 116,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    33,
+    40,
+    39,
+    23,
+    47,
+    35,
+    22,
+    5
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 244,
+   "recentFiles": []
+  },
+  {
+   "id": "design-tokens",
+   "name": "design-tokens",
+   "source": "git",
+   "description": "团队共享的设计 Token",
+   "readmeTitle": "design-tokens",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178C6",
+     "share": 1.0
+    }
+   ],
+   "loc": 913,
+   "created": "2025-06-01",
+   "myFirst": "2025-06-01",
+   "myLast": "2026-10-22",
+   "contributors": 2,
+   "remote": "",
+   "isNew": false,
+   "events": 49,
+   "commits": 49,
+   "linesAdded": 1694,
+   "linesDeleted": 1497,
+   "activeDays": 39,
+   "monthly": [
+    4,
+    6,
+    9,
+    1,
+    3,
+    8,
+    2,
+    3,
+    10,
+    3,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 2,
+   "commitsAll": 74,
+   "recentFiles": []
+  },
+  {
+   "id": "sketches",
+   "name": "sketches",
+   "source": "files",
+   "description": "周末的创意编程草稿本：流场、极光着色器、粒子。",
+   "readmeTitle": "sketches",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#F1E05A",
+     "share": 0.651
+    },
+    {
+     "name": "GLSL",
+     "color": "#5686A5",
+     "share": 0.186
+    },
+    {
+     "name": "HTML",
+     "color": "#E34C26",
+     "share": 0.163
+    }
+   ],
+   "loc": 430,
+   "created": "2026-03-14",
+   "myFirst": "2026-03-14",
+   "myLast": "2026-11-21",
+   "contributors": 1,
+   "remote": "",
+   "isNew": true,
+   "events": 6,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 4,
+   "monthly": [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "docs": 0,
+   "files": 6,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": [
+    "index.html",
+    "main.js",
+    "shader.frag",
+    "README.md",
+    "sketch.js"
+   ]
+  }
+ ],
+ "newProjects": [
+  {
+   "name": "sketches",
+   "created": "2026-03-14",
+   "first": {
+    "kind": "save",
+    "date": "2026-03-14",
+    "time": "23:38",
+    "cat": "code",
+    "file": "flowfield/sketch.js",
+    "name": "sketch.js"
+   }
+  },
+  {
+   "name": "ai-notes",
+   "created": "2026-05-02",
+   "first": {
+    "kind": "commit",
+    "date": "2026-05-02",
+    "time": "15:20",
+    "cat": "code",
+    "message": "init: 第一行代码，给自己做个笔记助手"
+   }
+  }
+ ],
+ "oldProjects": [
+  {
+   "id": "leetcode",
+   "name": "leetcode",
+   "source": "git",
+   "description": "刷题记录，一天一道。",
+   "readmeTitle": "leetcode",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "share": 0.75
+    },
+    {
+     "name": "Java",
+     "color": "#B07219",
+     "share": 0.25
+    }
+   ],
+   "loc": 1043,
+   "created": "2018-09-03",
+   "myFirst": "2018-09-03",
+   "myLast": "2019-04-11",
+   "contributors": 1,
+   "remote": "",
+   "isNew": false,
+   "events": 0,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 112,
+   "recentFiles": []
+  },
+  {
+   "id": "todo-app",
+   "name": "todo-app",
+   "source": "git",
+   "description": "我的第一个 Vue 项目：待办清单",
+   "readmeTitle": "todo-app",
+   "languages": [
+    {
+     "name": "Vue",
+     "color": "#41B883",
+     "share": 0.5
+    },
+    {
+     "name": "JavaScript",
+     "color": "#F1E05A",
+     "share": 0.5
+    }
+   ],
+   "loc": 1043,
+   "created": "2019-07-14",
+   "myFirst": "2019-07-14",
+   "myLast": "2019-12-20",
+   "contributors": 1,
+   "remote": "",
+   "isNew": false,
+   "events": 0,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 46,
+   "recentFiles": []
+  },
+  {
+   "id": "blog",
+   "name": "blog",
+   "source": "git",
+   "description": "用 Jekyll 搭的个人博客，写过一些读书笔记和年终总结。",
+   "readmeTitle": "blog",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#E34C26",
+     "share": 0.333
+    },
+    {
+     "name": "Ruby",
+     "color": "#701516",
+     "share": 0.333
+    },
+    {
+     "name": "SCSS",
+     "color": "#C6538C",
+     "share": 0.333
+    }
+   ],
+   "loc": 1303,
+   "created": "2020-03-08",
+   "myFirst": "2020-03-08",
+   "myLast": "2021-05-30",
+   "contributors": 1,
+   "remote": "",
+   "isNew": false,
+   "events": 0,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 41,
+   "recentFiles": []
+  },
+  {
+   "id": "wechat-bot",
+   "name": "wechat-bot",
+   "source": "files",
+   "description": "微信自动回复小机器人，每天早上给家里群发天气预报。",
+   "readmeTitle": "wechat-bot",
+   "languages": [
+    {
+     "name": "笔记",
+     "color": "#8E8E93",
+     "share": 0.5
+    },
+    {
+     "name": "代码",
+     "color": "#4FC3F7",
+     "share": 0.5
+    }
+   ],
+   "loc": 230,
+   "created": "2023-04-02",
+   "myFirst": "2023-04-02",
+   "myLast": "2023-05-20",
+   "contributors": 1,
+   "remote": "",
+   "isNew": false,
+   "events": 0,
+   "commits": 0,
+   "linesAdded": 0,
+   "linesDeleted": 0,
+   "activeDays": 0,
+   "monthly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "docs": 0,
+   "files": 0,
+   "docWords": 0,
+   "slides": 0,
+   "tags": 0,
+   "commitsAll": 0,
+   "recentFiles": []
+  }
+ ],
+ "career": {
+  "first": {
+   "kind": "commit",
+   "date": "2018-09-03",
+   "project": "leetcode",
+   "message": "add: 0200 岛屿数量"
+  },
+  "years": 9,
+  "commitsAll": 2046,
+  "projectsAll": 9
+ },
+ "wealth": {
+  "yearLines": 46461,
+  "yearLinesGit": 46031,
+  "yearLinesFiles": 430,
+  "allLines": 84019,
+  "allLinesGit": 83359,
+  "allLinesFiles": 660,
+  "docWords": 20,
+  "docPages": 0,
+  "slides": 0
+ }
+}
