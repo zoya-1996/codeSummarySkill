@@ -6,8 +6,8 @@ make_demo.py — 生成虚构的示例工作区，用来预览和测试「年度
   python3 make_demo.py /tmp/demo-code --kind code      # 程序员：带完整 git 历史的仓库 + 没有 git 的项目
   python3 make_demo.py /tmp/demo-office --kind office  # 办公：Word/PPT/Excel/PDF/设计稿，文件里带真实的文档属性
 
-  python3 ../annual-summary/scripts/collect.py /tmp/demo-code --me azhou@example.com --no-auto-identity --outdir /tmp/out-code
-  python3 ../annual-summary/scripts/collect.py /tmp/demo-office --me 林夕 --no-auto-identity --outdir /tmp/out-office
+  python3 ../annual-summary-lights/scripts/collect.py /tmp/demo-code --me azhou@example.com --no-auto-identity --outdir /tmp/out-code
+  python3 ../annual-summary-lights/scripts/collect.py /tmp/demo-office --me 林夕 --no-auto-identity --outdir /tmp/out-office
   （加 --no-auto-identity 是为了不读这台电脑的用户名和 git 设置，生成的数据和包里的示例一致）
 
 程序员示例：阿舟 <azhou@example.com>；队友老王、小雨、Chen Jie、Mia；dependabot（机器人）和 Claude（AI 伙伴）。

@@ -1,7 +1,7 @@
 ---
-name: annual-summary
-display_name: "年度总结"
-display_name_en: "Annual Summary"
+name: annual-summary-lights
+display_name: "年度总结·亮灯的一年"
+display_name_en: "Annual Summary - A Year of Lights"
 description: "用户想做年度总结、年终总结、年中总结、工作回顾、述职材料、代码年报，或想抽年度关键词 / 新年签时使用。读取用户指定的工作文件夹、压缩包或几个单独的文件（可以一次给多个，合成一份）：git 提交记录，Word / PPT / Excel / PDF 等文件自带的保存时间、保存次数、编辑时长和「最终版」式的版本命名。生成一份从深夜走到黎明的 H5 年度报告，结尾抽一支下一年的新年签，可以发布成能发微信的链接；也可以只出给领导看的文字版总结，或只抽签。程序员和办公人群都适用。即使用户只说「帮我写个年终总结」「看看我今年都干了啥」，也使用本技能。"
 description_zh: "把这一年写过的代码、改过的文件，变成一份会发光的年度总结，再给新的一年抽一支签。"
 description_en: "Turn a year of commits and office files into a glowing H5 year-in-review, a formal written summary, and a New Year keyword draw."
@@ -159,7 +159,7 @@ python3 scripts/render.py --mode fortune --story "<story.json>" [--data "<data.j
 - `scripts/render.py`：把 data.json + story.json 内联成单文件 H5，默认同时出完整版和分享版；`--mode fortune` 只出新年签
 - `scripts/publish.py`：把一个 HTML 发布成公开链接（只在用户要求时用，唯一联网的脚本）
 - `scripts/snapshot.py`：无头浏览器逐页截图，用来检查
-- `assets/`：H5 模板（index.html / style.css / app.js / music.js）和背景音乐（bgm.m4a，渲染时自动嵌进页面），一般不需要改
+- `assets/`：H5 模板（index.html / style.css / app.js / music.js），一般不需要改。目录里有 `bgm.m4a` 时，渲染会把它嵌进页面当背景音乐；没有这个文件（从技能市场安装的就没有），页面弹内置的钢琴小曲
 - `assets/demo-*.json`：内置示例。办公、程序员各一套数据和文案（`demo-office-data.json` / `demo-office-story.json`、`demo-code-…`），以及一份只抽签模式的示例文案（`demo-fortune-story.json`）
 - `references/copywriting.md`：文案指南（写 story.json 前必读）
 - `references/story-schema.md`：story.json 字段说明

@@ -4,9 +4,9 @@
 
 ## 已检查
 
-- SKILL.md 的 YAML 用 Ruby `YAML.safe_load` 解析通过：10 个字段（name、display_name、display_name_en、description、description_zh、description_en、examples_zh、examples_en、version、author）都有非空文本，作者为 zoya，版本 1.0.0，目录名与技能标识 `annual-summary` 一致。`agents/openai.yaml` 同样解析通过。
+- SKILL.md 的 YAML 用 Ruby `YAML.safe_load` 解析通过：10 个字段（name、display_name、display_name_en、description、description_zh、description_en、examples_zh、examples_en、version、author）都有非空文本，作者为 zoya，版本 1.0.0，目录名与技能标识 `annual-summary-lights` 一致。`agents/openai.yaml` 同样解析通过。
 - SKILL.md 引用的 `references/copywriting.md`、`references/story-schema.md`、`references/report.md`、`assets/demo-office-story.json`、`assets/demo-code-story.json` 都存在。
-- 包只收录运行文件：SKILL.md、agents/、scripts/（collect / render / snapshot / publish）、assets/（H5 模板、背景音乐与两套示例）、references/。示例生成器 `dev/make_demo.py`、本文件、市场文案和验收清单不进包。
+- 包只收录运行文件：SKILL.md、agents/、scripts/（collect / render / snapshot / publish）、assets/（H5 模板、背景音乐与两套示例）、references/；上传市场用的 `annual-summary-lights-1.0.0-skillhub.zip` 不带背景音乐文件，其余相同。示例生成器 `dev/make_demo.py`、本文件、市场文案和验收清单不进包。
 - 图标由 SVG 导出 PNG，512×512，已查看实际图像。该尺寸是交付选择，不声明为市场硬性规定。
 
 ## 本地流水线测试
@@ -88,7 +88,23 @@
 - 依据：WorkBuddy 文档「技能管理 · 上传技能规范」（cloud.tencent.com/document/product/1831/134420）给的结构是一个以技能命名的文件夹，里面放 SKILL.md 和 scripts/、references/、assets/ 这样的一层子目录（assets 放「图标、模板等资源」）。文档没写层级上限，以平台报错为准。
 - 现在：H5 模板（index.html / style.css / app.js / music.js）、背景音乐 bgm.m4a 和示例都平放在 `assets/` 里，示例改名为 `demo-office-data.json`、`demo-office-story.json`、`demo-code-data.json`、`demo-code-story.json`、`demo-fortune-story.json`。包里最深一级是 `annual-summary/assets/app.js` 这样的路径。还是 19 个文件；搬过去的文件逐字节没变，只改了 render.py、SKILL.md、references/story-schema.md 里的路径。
 - 核对：按新目录渲染的三份示例、按真实流程渲染的完整版和分享版，都和搬之前逐字节相同；render.py 里两处读示例的检查（照抄示例、套话）读不到文件时会静默跳过，所以单独核对过，新旧目录读到的内容一样。打包时检查：只有一层子目录，没有缓存和隐藏文件，19 个文件，约 1.3 MB。
-- 未验证：平台的其他规则查不到公开文档。腾讯云智能体开发平台的 Skills 规范（cloud.tencent.com/document/product/1759/134602）不允许包里有二进制文件（图片、音视频），WorkBuddy 的文档没这么写；如果上传时再报「不支持的文件」之类，问题会出在 bgm.m4a：可以去掉它（页面改弹内置的钢琴小曲），或者改成文本形式存放。
+- 未验证：平台的其他规则查不到公开文档。腾讯云智能体开发平台的 Skills 规范（cloud.tencent.com/document/product/1759/134602）不允许包里有二进制文件（图片、音视频），WorkBuddy 的文档没这么写。后来提交时报了音频文件不允许，见下一节。
+
+## 上传：文件类型
+
+- 起因：目录层级的问题解决后，在 SkillHub 提交时报「提交失败：不允许的文件类型: assets/bgm.m4a」。市场不接受音频文件。
+- 现在：发布包分成两个，都从同一份源码打出来，只差这一个文件。`annual-summary-lights-1.0.0.zip`（19 个文件，1.3 MB）带音乐文件，用于自己安装（WorkBuddy 本地导入、Claude Code、Codex）；`annual-summary-lights-1.0.0-skillhub.zip`（18 个文件，约 180 KB）不带，用于上传 SkillHub。没有音乐文件时，渲染出来的页面弹内置的钢琴小曲（这条路本来就是「设备放不了音乐文件」时的后备），页面从约 1.75 MB 变成约 230 KB。SKILL.md 里对 assets/ 的说明改成两种情况都讲得通。
+- 没有采用的办法：把音乐转成 base64 文本再放进包里。文件类型检查大概能过，但这等于绕开市场的限制，一大段编码数据也容易被安全扫描或人工审核拦下，风险落在发布者的账号上。
+- 测试（都从市场版的包解出来跑）：包里只有 .md / .py / .js / .json / .yaml / .html / .css 七种文本文件，没有超过两级的目录；逐页测试（完整版 20 页、分享版 16 页、只抽签 2 页）、抽签、海报、回放、翻牌、月份展开、日历提示、分享版打码，结果和带音乐的包一样，0 报错；采集结果和包内示例一致。真实页面里（办公完整版和分享版、程序员完整版、只抽签）：页面里没有嵌音乐数据，点「开始回忆」后有声音，关掉静音，再开恢复，切到后台停，回来恢复，抽签正常，0 报错。离线渲染 240 秒（两圈多）：平均 -23 dB、峰值 -8 dB，没有削波，中间没有断，和当初写这首小曲时量的一样。
+- 未验证：内置的钢琴小曲没有人听过（我听不到声音，用户选自己的曲子时也还没听过它），好不好听要人来判断，可以打开根目录的 `demo-office-builtin-music.html` 听。市场允许哪些文件类型查不到公开说明：这次报错只点了 bgm.m4a 一个文件，如果它是查到第一个就停，排在后面的 .css / .js 有没有问题还不知道，要再提交一次才清楚。
+
+## 上传：名称和标识
+
+- 起因：目录层级的问题解决后，WorkBuddy 的上传页接连报了两次名字被占用。先是「该名称“年度总结”已被使用，请修改 SKILL.md 中的 display_name（需在同类型资产中保持唯一）」，改了显示名称之后是「技能名称 "annual-summary" 已被占用，请修改 SKILL.md 中的 name 字段后重新打包上传」。
+- 现在：显示名称是「年度总结·亮灯的一年」，技能标识是 `annual-summary-lights`，英文名是 Annual Summary - A Year of Lights。跟着标识一起改的：技能文件夹的名字（规范要求和标识一致）、两个发布包的文件名（`annual-summary-lights-1.0.0.zip`、`annual-summary-lights-1.0.0-skillhub.zip`）、说明里的路径；显示名称同步到了 `agents/openai.yaml`（Codex 里显示的名字）、市场填写稿、验收清单和 README 标题。
+- 没有改的：发布目录还叫 `release/annual-summary/`；脚本和页面里的内部名字（默认输出目录 `annual-summary-output`、页面里区分完整版和分享版的标记、浏览器里记住抽签结果和音乐开关的键）都没动，所以已经生成、已经发布的页面不受影响，抽过的签也还在。版本号仍是 1.0.0。
+- 核对：两个包里 SKILL.md 的 `name`、包里顶层文件夹的名字、源码目录的名字三者一致；改名之后从两个包各解出来重跑了逐页、交互、分享版和音乐的测试，结果不变。
+- 未验证：新的名称和标识在平台上有没有被占用，只有上传时才知道。各个 Agent 里按旧标识装过的那一份不会自动消失，要手动删掉，不然会有两个技能同时响应。
 
 ## 海报保存与链接
 

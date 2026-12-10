@@ -1,10 +1,10 @@
 # 市场填写稿
 
-名称：年度总结
+名称：年度总结·亮灯的一年
 
 作者：zoya
 
-英文名称：Annual Summary
+英文名称：Annual Summary - A Year of Lights
 
 版本：1.0.0
 

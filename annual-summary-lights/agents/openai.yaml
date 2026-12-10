@@ -1,4 +1,4 @@
 interface:
-  display_name: "年度总结"
+  display_name: "年度总结·亮灯的一年"
   short_description: "把这一年的代码和文件，变成一份会发光的年度总结，再抽一支新年签"
   default_prompt: "帮我做一份今年的年度总结，我的工作文件夹在：[路径]"
